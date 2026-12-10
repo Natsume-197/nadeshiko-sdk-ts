@@ -2,7 +2,7 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AddExcludedMediaData, AddExcludedMediaErrors, AddExcludedMediaResponses, AddFavoriteMediaData, AddFavoriteMediaErrors, AddFavoriteMediaResponses, AddSegmentToCollectionData, AddSegmentToCollectionErrors, AddSegmentToCollectionResponses, BatchUpdateAdminReportsData, BatchUpdateAdminReportsErrors, BatchUpdateAdminReportsResponses, BoostContentRequestData, BoostContentRequestErrors, BoostContentRequestResponses, BulkDeleteAdminReportsData, BulkDeleteAdminReportsErrors, BulkDeleteAdminReportsResponses, BulkUpdateAdminReportsData, BulkUpdateAdminReportsErrors, BulkUpdateAdminReportsResponses, CheckWordWatchData, CheckWordWatchErrors, CheckWordWatchResponses, ClearFamiliarMediaData, ClearFamiliarMediaErrors, ClearFamiliarMediaResponses, CompletePatreonLinkData, CompletePatreonLinkErrors, CompletePatreonLinkResponses, CompleteTrackerLinkData, CompleteTrackerLinkErrors, CompleteTrackerLinkResponses, CompleteUserDictionaryUploadData, CompleteUserDictionaryUploadErrors, CompleteUserDictionaryUploadResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateContentRequestData, CreateContentRequestErrors, CreateContentRequestResponses, CreateEpisodeData, CreateEpisodeErrors, CreateEpisodeResponses, CreateFeedbackData, CreateFeedbackErrors, CreateFeedbackResponses, CreateMediaData, CreateMediaErrors, CreateMediaResponses, CreateSegmentData, CreateSegmentErrors, CreateSegmentResponses, CreateSegmentsBatchData, CreateSegmentsBatchErrors, CreateSegmentsBatchResponses, CreateUserApiKeyData, CreateUserApiKeyErrors, CreateUserApiKeyResponses, CreateUserReportData, CreateUserReportErrors, CreateUserReportResponses, DeleteAdminReportData, DeleteAdminReportErrors, DeleteAdminReportResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteEpisodeData, DeleteEpisodeErrors, DeleteEpisodeResponses, DeleteMediaData, DeleteMediaErrors, DeleteMediaResponses, DeleteUserActivityByDateData, DeleteUserActivityByDateErrors, DeleteUserActivityByDateResponses, DeleteUserActivityByIdData, DeleteUserActivityByIdErrors, DeleteUserActivityByIdResponses, DeleteUserActivityData, DeleteUserActivityErrors, DeleteUserActivityResponses, DeleteUserDictionaryData, DeleteUserDictionaryErrors, DeleteUserDictionaryResponses, DeleteWordWatchData, DeleteWordWatchErrors, DeleteWordWatchResponses, ExportUserDataData, ExportUserDataErrors, ExportUserDataResponses, ForgetFamiliarMediaData, ForgetFamiliarMediaErrors, ForgetFamiliarMediaResponses, GetAdminEmailData, GetAdminEmailErrors, GetAdminEmailResponses, GetAdminOverviewData, GetAdminOverviewErrors, GetAdminOverviewResponses, GetAdminPatreonOverviewData, GetAdminPatreonOverviewErrors, GetAdminPatreonOverviewResponses, GetAdminUserQuotaData, GetAdminUserQuotaErrors, GetAdminUserQuotaResponses, GetAdminUsersWithProvidersData, GetAdminUsersWithProvidersErrors, GetAdminUsersWithProvidersResponses, GetAnnouncementData, GetAnnouncementErrors, GetAnnouncementResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCollectionStatsData, GetCollectionStatsErrors, GetCollectionStatsResponses, GetContentRequestAllowanceData, GetContentRequestAllowanceErrors, GetContentRequestAllowanceResponses, GetCoveredWordsData, GetCoveredWordsErrors, GetCoveredWordsResponses, GetDictionaryKanjiData, GetDictionaryKanjiErrors, GetDictionaryKanjiIndexData, GetDictionaryKanjiIndexErrors, GetDictionaryKanjiIndexResponses, GetDictionaryKanjiResponses, GetEmailPreferencesByTokenData, GetEmailPreferencesByTokenErrors, GetEmailPreferencesByTokenResponses, GetEpisodeData, GetEpisodeErrors, GetEpisodeResponses, GetFeedbackFormTokenData, GetFeedbackFormTokenErrors, GetFeedbackFormTokenResponses, GetMeData, GetMediaData, GetMediaErrors, GetMediaResponses, GetMeErrors, GetMeResponses, GetPatreonConnectionData, GetPatreonConnectionErrors, GetPatreonConnectionResponses, GetSearchStatsData, GetSearchStatsErrors, GetSearchStatsResponses, GetSegmentContextData, GetSegmentContextErrors, GetSegmentContextResponses, GetSegmentData, GetSegmentErrors, GetSegmentResponses, GetStatsOverviewData, GetStatsOverviewErrors, GetStatsOverviewResponses, GetTrackerConnectionData, GetTrackerConnectionErrors, GetTrackerConnectionResponses, GetUnreadNotificationCountData, GetUnreadNotificationCountErrors, GetUnreadNotificationCountResponses, GetUserActivityHeatmapData, GetUserActivityHeatmapErrors, GetUserActivityHeatmapResponses, GetUserActivityStatsData, GetUserActivityStatsErrors, GetUserActivityStatsResponses, GetUserPreferencesData, GetUserPreferencesErrors, GetUserPreferencesResponses, IdentifyDictionaryWordData, IdentifyDictionaryWordErrors, IdentifyDictionaryWordResponses, LiftAdminEmailSuppressionData, LiftAdminEmailSuppressionErrors, LiftAdminEmailSuppressionResponses, ListAdminContentRequestsData, ListAdminContentRequestsErrors, ListAdminContentRequestsResponses, ListAdminEmailsData, ListAdminEmailsErrors, ListAdminEmailsResponses, ListAdminEmailSuppressionsData, ListAdminEmailSuppressionsErrors, ListAdminEmailSuppressionsResponses, ListAdminReportsData, ListAdminReportsErrors, ListAdminReportsResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListContentRequestsData, ListContentRequestsErrors, ListContentRequestsResponses, ListEpisodesData, ListEpisodesErrors, ListEpisodesResponses, ListExcludedMediaData, ListExcludedMediaErrors, ListExcludedMediaResponses, ListFamiliarMediaData, ListFamiliarMediaErrors, ListFamiliarMediaResponses, ListFavoriteMediaData, ListFavoriteMediaErrors, ListFavoriteMediaResponses, ListMediaData, ListMediaErrors, ListMediaResponses, ListMyContentRequestsData, ListMyContentRequestsErrors, ListMyContentRequestsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListSegmentRevisionsData, ListSegmentRevisionsErrors, ListSegmentRevisionsResponses, ListSegmentsData, ListSegmentsErrors, ListSegmentsResponses, ListTiersData, ListTiersErrors, ListTiersResponses, ListUserActivityData, ListUserActivityErrors, ListUserActivityResponses, ListUserDictionariesData, ListUserDictionariesErrors, ListUserDictionariesResponses, ListWordWatchesData, ListWordWatchesErrors, ListWordWatchesResponses, MarkNotificationsReadData, MarkNotificationsReadErrors, MarkNotificationsReadResponses, MergeAdminContentRequestData, MergeAdminContentRequestErrors, MergeAdminContentRequestResponses, ModerateEpisodeSegmentsData, ModerateEpisodeSegmentsErrors, ModerateEpisodeSegmentsResponses, RefreshAdminPatreonConnectionData, RefreshAdminPatreonConnectionErrors, RefreshAdminPatreonConnectionResponses, RefreshAllAdminPatreonConnectionsData, RefreshAllAdminPatreonConnectionsErrors, RefreshAllAdminPatreonConnectionsResponses, RemoveExcludedMediaData, RemoveExcludedMediaErrors, RemoveExcludedMediaResponses, RemoveFavoriteMediaData, RemoveFavoriteMediaErrors, RemoveFavoriteMediaResponses, RemoveSegmentFromCollectionData, RemoveSegmentFromCollectionErrors, RemoveSegmentFromCollectionResponses, ResendAdminEmailData, ResendAdminEmailErrors, ResendAdminEmailResponses, ReserveUserDictionaryUploadData, ReserveUserDictionaryUploadErrors, ReserveUserDictionaryUploadResponses, RestoreSegmentRevisionData, RestoreSegmentRevisionErrors, RestoreSegmentRevisionResponses, SearchCollectionSegmentsData, SearchCollectionSegmentsErrors, SearchCollectionSegmentsResponses, SearchData, SearchErrors, SearchMediaData, SearchMediaErrors, SearchMediaResponses, SearchResponses, SearchWordsData, SearchWordsErrors, SearchWordsResponses, SetWordWatchData, SetWordWatchErrors, SetWordWatchResponses, StartPatreonLinkData, StartPatreonLinkErrors, StartPatreonLinkResponses, StartTrackerLinkData, StartTrackerLinkErrors, StartTrackerLinkResponses, SyncTrackerConnectionData, SyncTrackerConnectionErrors, SyncTrackerConnectionResponses, TrackUserActivityData, TrackUserActivityErrors, TrackUserActivityResponses, TriggerCoveredWordsUpdateData, TriggerCoveredWordsUpdateErrors, TriggerCoveredWordsUpdateResponses, UnlinkAdminPatreonConnectionData, UnlinkAdminPatreonConnectionErrors, UnlinkAdminPatreonConnectionResponses, UnlinkPatreonData, UnlinkPatreonErrors, UnlinkPatreonResponses, UnlinkTrackerData, UnlinkTrackerErrors, UnlinkTrackerResponses, UnsubscribeFromEmailData, UnsubscribeFromEmailErrors, UnsubscribeFromEmailResponses, UnvoteContentRequestData, UnvoteContentRequestErrors, UnvoteContentRequestResponses, UpdateAdminContentRequestData, UpdateAdminContentRequestErrors, UpdateAdminContentRequestResponses, UpdateAdminReportData, UpdateAdminReportErrors, UpdateAdminReportResponses, UpdateAdminUserQuotaData, UpdateAdminUserQuotaErrors, UpdateAdminUserQuotaResponses, UpdateAnnouncementData, UpdateAnnouncementErrors, UpdateAnnouncementResponses, UpdateCollectionData, UpdateCollectionErrors, UpdateCollectionResponses, UpdateCollectionSegmentData, UpdateCollectionSegmentErrors, UpdateCollectionSegmentResponses, UpdateEmailPreferencesByTokenData, UpdateEmailPreferencesByTokenErrors, UpdateEmailPreferencesByTokenResponses, UpdateEpisodeData, UpdateEpisodeErrors, UpdateEpisodeResponses, UpdateMediaData, UpdateMediaErrors, UpdateMediaResponses, UpdateSegmentData, UpdateSegmentErrors, UpdateSegmentResponses, UpdateTrackerSettingsData, UpdateTrackerSettingsErrors, UpdateTrackerSettingsResponses, UpdateUserDictionariesData, UpdateUserDictionariesErrors, UpdateUserDictionariesResponses, UpdateUserPreferencesData, UpdateUserPreferencesErrors, UpdateUserPreferencesResponses, UpdateWordWatchData, UpdateWordWatchErrors, UpdateWordWatchResponses, VoteContentRequestData, VoteContentRequestErrors, VoteContentRequestResponses, WithdrawContentRequestData, WithdrawContentRequestErrors, WithdrawContentRequestResponses } from './types.gen';
+import type { AddExcludedMediaData, AddExcludedMediaErrors, AddExcludedMediaResponses, AddFavoriteMediaData, AddFavoriteMediaErrors, AddFavoriteMediaResponses, AddSegmentToCollectionData, AddSegmentToCollectionErrors, AddSegmentToCollectionResponses, BatchUpdateAdminReportsData, BatchUpdateAdminReportsErrors, BatchUpdateAdminReportsResponses, BoostContentRequestData, BoostContentRequestErrors, BoostContentRequestResponses, BulkDeleteAdminReportsData, BulkDeleteAdminReportsErrors, BulkDeleteAdminReportsResponses, BulkUpdateAdminReportsData, BulkUpdateAdminReportsErrors, BulkUpdateAdminReportsResponses, CancelAdminEmailBroadcastData, CancelAdminEmailBroadcastErrors, CancelAdminEmailBroadcastResponses, CheckWordWatchData, CheckWordWatchErrors, CheckWordWatchResponses, ClearFamiliarMediaData, ClearFamiliarMediaErrors, ClearFamiliarMediaResponses, CompletePatreonLinkData, CompletePatreonLinkErrors, CompletePatreonLinkResponses, CompleteTrackerLinkData, CompleteTrackerLinkErrors, CompleteTrackerLinkResponses, CompleteUserDictionaryUploadData, CompleteUserDictionaryUploadErrors, CompleteUserDictionaryUploadResponses, CreateAdminEmailBroadcastData, CreateAdminEmailBroadcastErrors, CreateAdminEmailBroadcastResponses, CreateAdminPollData, CreateAdminPollErrors, CreateAdminPollResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateContentRequestData, CreateContentRequestErrors, CreateContentRequestResponses, CreateEpisodeData, CreateEpisodeErrors, CreateEpisodeResponses, CreateFeedbackData, CreateFeedbackErrors, CreateFeedbackResponses, CreateMediaData, CreateMediaErrors, CreateMediaResponses, CreateSegmentData, CreateSegmentErrors, CreateSegmentResponses, CreateSegmentsBatchData, CreateSegmentsBatchErrors, CreateSegmentsBatchResponses, CreateUserApiKeyData, CreateUserApiKeyErrors, CreateUserApiKeyResponses, CreateUserReportData, CreateUserReportErrors, CreateUserReportResponses, DeleteAdminEmailBroadcastData, DeleteAdminEmailBroadcastErrors, DeleteAdminEmailBroadcastResponses, DeleteAdminPollData, DeleteAdminPollErrors, DeleteAdminPollResponses, DeleteAdminReportData, DeleteAdminReportErrors, DeleteAdminReportResponses, DeleteAdminUserData, DeleteAdminUserErrors, DeleteAdminUserResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteEpisodeData, DeleteEpisodeErrors, DeleteEpisodeResponses, DeleteMediaData, DeleteMediaErrors, DeleteMediaResponses, DeleteUserActivityByDateData, DeleteUserActivityByDateErrors, DeleteUserActivityByDateResponses, DeleteUserActivityByIdData, DeleteUserActivityByIdErrors, DeleteUserActivityByIdResponses, DeleteUserActivityData, DeleteUserActivityErrors, DeleteUserActivityResponses, DeleteUserDictionaryData, DeleteUserDictionaryErrors, DeleteUserDictionaryResponses, DeleteWordWatchData, DeleteWordWatchErrors, DeleteWordWatchResponses, EstimateAdminEmailBroadcastData, EstimateAdminEmailBroadcastErrors, EstimateAdminEmailBroadcastResponses, ExportUserDataData, ExportUserDataErrors, ExportUserDataResponses, ForgetFamiliarMediaData, ForgetFamiliarMediaErrors, ForgetFamiliarMediaResponses, GetAdminApiUsageData, GetAdminApiUsageErrors, GetAdminApiUsageResponses, GetAdminDictionariesData, GetAdminDictionariesErrors, GetAdminDictionariesResponses, GetAdminEmailData, GetAdminEmailErrors, GetAdminEmailResponses, GetAdminOverviewData, GetAdminOverviewErrors, GetAdminOverviewResponses, GetAdminPatreonOverviewData, GetAdminPatreonOverviewErrors, GetAdminPatreonOverviewResponses, GetAdminUserData, GetAdminUserErrors, GetAdminUserQuotaData, GetAdminUserQuotaErrors, GetAdminUserQuotaResponses, GetAdminUserResponses, GetAdminUsersWithProvidersData, GetAdminUsersWithProvidersErrors, GetAdminUsersWithProvidersResponses, GetAnnouncementData, GetAnnouncementErrors, GetAnnouncementResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCollectionStatsData, GetCollectionStatsErrors, GetCollectionStatsResponses, GetContentRequestAllowanceData, GetContentRequestAllowanceErrors, GetContentRequestAllowanceResponses, GetCoveredWordsData, GetCoveredWordsErrors, GetCoveredWordsResponses, GetDictionaryKanjiCustomData, GetDictionaryKanjiCustomErrors, GetDictionaryKanjiCustomResponses, GetDictionaryKanjiData, GetDictionaryKanjiErrors, GetDictionaryKanjiIndexData, GetDictionaryKanjiIndexErrors, GetDictionaryKanjiIndexResponses, GetDictionaryKanjiResponses, GetDictionaryVocabularyData, GetDictionaryVocabularyErrors, GetDictionaryVocabularyResponses, GetEmailPreferencesByTokenData, GetEmailPreferencesByTokenErrors, GetEmailPreferencesByTokenResponses, GetEpisodeData, GetEpisodeErrors, GetEpisodeResponses, GetFeedbackFormTokenData, GetFeedbackFormTokenErrors, GetFeedbackFormTokenResponses, GetGrammarIndexData, GetGrammarIndexErrors, GetGrammarIndexResponses, GetGrammarLessonData, GetGrammarLessonErrors, GetGrammarLessonResponses, GetGrammarSearchableData, GetGrammarSearchableErrors, GetGrammarSearchableResponses, GetMeData, GetMediaData, GetMediaErrors, GetMediaResponses, GetMeErrors, GetMeResponses, GetPatreonConnectionData, GetPatreonConnectionErrors, GetPatreonConnectionResponses, GetSearchStatsData, GetSearchStatsErrors, GetSearchStatsResponses, GetSegmentContextData, GetSegmentContextErrors, GetSegmentContextResponses, GetSegmentData, GetSegmentErrors, GetSegmentResponses, GetStatsOverviewData, GetStatsOverviewErrors, GetStatsOverviewResponses, GetTrackerConnectionData, GetTrackerConnectionErrors, GetTrackerConnectionResponses, GetUnreadNotificationCountData, GetUnreadNotificationCountErrors, GetUnreadNotificationCountResponses, GetUserActivityHeatmapData, GetUserActivityHeatmapErrors, GetUserActivityHeatmapResponses, GetUserActivityStatsData, GetUserActivityStatsErrors, GetUserActivityStatsResponses, GetUserPreferencesData, GetUserPreferencesErrors, GetUserPreferencesResponses, IdentifyDictionaryWordData, IdentifyDictionaryWordErrors, IdentifyDictionaryWordResponses, LiftAdminEmailSuppressionData, LiftAdminEmailSuppressionErrors, LiftAdminEmailSuppressionResponses, ListAdminAuditLogData, ListAdminAuditLogErrors, ListAdminAuditLogResponses, ListAdminContentRequestsData, ListAdminContentRequestsErrors, ListAdminContentRequestsResponses, ListAdminEmailBroadcastsData, ListAdminEmailBroadcastsErrors, ListAdminEmailBroadcastsResponses, ListAdminEmailsData, ListAdminEmailsErrors, ListAdminEmailsResponses, ListAdminEmailSuppressionsData, ListAdminEmailSuppressionsErrors, ListAdminEmailSuppressionsResponses, ListAdminFeedbackData, ListAdminFeedbackErrors, ListAdminFeedbackResponses, ListAdminNotificationBroadcastsData, ListAdminNotificationBroadcastsErrors, ListAdminNotificationBroadcastsResponses, ListAdminNotificationSettingsData, ListAdminNotificationSettingsErrors, ListAdminNotificationSettingsResponses, ListAdminPollsData, ListAdminPollsErrors, ListAdminPollsResponses, ListAdminReportsData, ListAdminReportsErrors, ListAdminReportsResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListContentRequestsData, ListContentRequestsErrors, ListContentRequestsResponses, ListEpisodesData, ListEpisodesErrors, ListEpisodesResponses, ListExcludedMediaData, ListExcludedMediaErrors, ListExcludedMediaResponses, ListFamiliarMediaData, ListFamiliarMediaErrors, ListFamiliarMediaResponses, ListFavoriteMediaData, ListFavoriteMediaErrors, ListFavoriteMediaResponses, ListMediaData, ListMediaErrors, ListMediaResponses, ListMyContentRequestsData, ListMyContentRequestsErrors, ListMyContentRequestsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListPollsData, ListPollsErrors, ListPollsResponses, ListSegmentRevisionsData, ListSegmentRevisionsErrors, ListSegmentRevisionsResponses, ListSegmentsData, ListSegmentsErrors, ListSegmentsResponses, ListTiersData, ListTiersErrors, ListTiersResponses, ListUserActivityData, ListUserActivityErrors, ListUserActivityResponses, ListUserDictionariesData, ListUserDictionariesErrors, ListUserDictionariesResponses, ListWordWatchesData, ListWordWatchesErrors, ListWordWatchesResponses, MarkNotificationsReadData, MarkNotificationsReadErrors, MarkNotificationsReadResponses, MergeAdminContentRequestData, MergeAdminContentRequestErrors, MergeAdminContentRequestResponses, ModerateEpisodeSegmentsData, ModerateEpisodeSegmentsErrors, ModerateEpisodeSegmentsResponses, PreviewAdminEmailTemplateData, PreviewAdminEmailTemplateErrors, PreviewAdminEmailTemplateResponses, PreviewContentRequestData, PreviewContentRequestErrors, PreviewContentRequestResponses, RefreshAdminPatreonConnectionData, RefreshAdminPatreonConnectionErrors, RefreshAdminPatreonConnectionResponses, RefreshAllAdminPatreonConnectionsData, RefreshAllAdminPatreonConnectionsErrors, RefreshAllAdminPatreonConnectionsResponses, RemoveExcludedMediaData, RemoveExcludedMediaErrors, RemoveExcludedMediaResponses, RemoveFavoriteMediaData, RemoveFavoriteMediaErrors, RemoveFavoriteMediaResponses, RemoveSegmentFromCollectionData, RemoveSegmentFromCollectionErrors, RemoveSegmentFromCollectionResponses, ResendAdminEmailData, ResendAdminEmailErrors, ResendAdminEmailResponses, ReserveUserDictionaryUploadData, ReserveUserDictionaryUploadErrors, ReserveUserDictionaryUploadResponses, RestoreSegmentRevisionData, RestoreSegmentRevisionErrors, RestoreSegmentRevisionResponses, ReverseDictionaryLookupData, ReverseDictionaryLookupErrors, ReverseDictionaryLookupResponses, RevokeAdminUserSessionsData, RevokeAdminUserSessionsErrors, RevokeAdminUserSessionsResponses, SearchCollectionSegmentsData, SearchCollectionSegmentsErrors, SearchCollectionSegmentsResponses, SearchData, SearchErrors, SearchMediaData, SearchMediaErrors, SearchMediaResponses, SearchResponses, SearchWordsData, SearchWordsErrors, SearchWordsResponses, SendAdminEmailBroadcastData, SendAdminEmailBroadcastErrors, SendAdminEmailBroadcastResponses, SendAdminNotificationBroadcastData, SendAdminNotificationBroadcastErrors, SendAdminNotificationBroadcastResponses, SetWordWatchData, SetWordWatchErrors, SetWordWatchResponses, StartPatreonLinkData, StartPatreonLinkErrors, StartPatreonLinkResponses, StartTrackerLinkData, StartTrackerLinkErrors, StartTrackerLinkResponses, SyncTrackerConnectionData, SyncTrackerConnectionErrors, SyncTrackerConnectionResponses, TestAdminEmailBroadcastData, TestAdminEmailBroadcastErrors, TestAdminEmailBroadcastResponses, TrackUserActivityData, TrackUserActivityErrors, TrackUserActivityResponses, TriggerCoveredWordsUpdateData, TriggerCoveredWordsUpdateErrors, TriggerCoveredWordsUpdateResponses, UnlinkAdminPatreonConnectionData, UnlinkAdminPatreonConnectionErrors, UnlinkAdminPatreonConnectionResponses, UnlinkPatreonData, UnlinkPatreonErrors, UnlinkPatreonResponses, UnlinkTrackerData, UnlinkTrackerErrors, UnlinkTrackerResponses, UnsubscribeFromEmailData, UnsubscribeFromEmailErrors, UnsubscribeFromEmailResponses, UnvoteContentRequestData, UnvoteContentRequestErrors, UnvoteContentRequestResponses, UpdateAdminContentRequestData, UpdateAdminContentRequestErrors, UpdateAdminContentRequestResponses, UpdateAdminEmailBroadcastData, UpdateAdminEmailBroadcastErrors, UpdateAdminEmailBroadcastResponses, UpdateAdminFeedbackData, UpdateAdminFeedbackErrors, UpdateAdminFeedbackResponses, UpdateAdminNotificationSettingData, UpdateAdminNotificationSettingErrors, UpdateAdminNotificationSettingResponses, UpdateAdminPollData, UpdateAdminPollErrors, UpdateAdminPollResponses, UpdateAdminReportData, UpdateAdminReportErrors, UpdateAdminReportResponses, UpdateAdminUserQuotaData, UpdateAdminUserQuotaErrors, UpdateAdminUserQuotaResponses, UpdateAdminUserRoleData, UpdateAdminUserRoleErrors, UpdateAdminUserRoleResponses, UpdateAnnouncementData, UpdateAnnouncementErrors, UpdateAnnouncementResponses, UpdateCollectionData, UpdateCollectionErrors, UpdateCollectionResponses, UpdateCollectionSegmentData, UpdateCollectionSegmentErrors, UpdateCollectionSegmentResponses, UpdateEmailPreferencesByTokenData, UpdateEmailPreferencesByTokenErrors, UpdateEmailPreferencesByTokenResponses, UpdateEpisodeData, UpdateEpisodeErrors, UpdateEpisodeResponses, UpdateMediaData, UpdateMediaErrors, UpdateMediaResponses, UpdateSegmentData, UpdateSegmentErrors, UpdateSegmentResponses, UpdateTrackerSettingsData, UpdateTrackerSettingsErrors, UpdateTrackerSettingsResponses, UpdateUserDictionariesData, UpdateUserDictionariesErrors, UpdateUserDictionariesResponses, UpdateUserPreferencesData, UpdateUserPreferencesErrors, UpdateUserPreferencesResponses, UpdateWordWatchData, UpdateWordWatchErrors, UpdateWordWatchResponses, UploadAdminEmailAssetData, UploadAdminEmailAssetErrors, UploadAdminEmailAssetResponses, VoteContentRequestData, VoteContentRequestErrors, VoteContentRequestResponses, VotePollData, VotePollErrors, VotePollResponses, WithdrawContentRequestData, WithdrawContentRequestErrors, WithdrawContentRequestResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean> = Options2<TData, ThrowOnError> & {
     /**
@@ -60,6 +60,28 @@ export const getContentRequestAllowance = <ThrowOnError extends boolean = false>
         }],
     url: '/v1/requests/me',
     ...options
+});
+
+/**
+ * Preview a request link
+ *
+ * What filing this link would do: the title and cover it names, whether that title is already on Nadeshiko (with the
+ * episodes we hold and, for anime, the total its source lists) and the open request it would vote on instead.
+ * Nothing is written.
+ *
+ */
+export const previewContentRequest = <ThrowOnError extends boolean = false>(options: Options<PreviewContentRequestData, ThrowOnError>) => (options.client ?? client).post<PreviewContentRequestResponses, PreviewContentRequestErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/requests/preview',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
 });
 
 /**
@@ -135,6 +157,34 @@ export const boostContentRequest = <ThrowOnError extends boolean = false>(option
         }],
     url: '/v1/requests/{requestId}/boost',
     ...options
+});
+
+/**
+ * List polls
+ *
+ * Open polls (newest first) or closed ones (most recently closed first). Public; with a session the reader's own
+ * vote is included and the counts of polls they voted on are shown.
+ *
+ */
+export const listPolls = <ThrowOnError extends boolean = false>(options?: Options<ListPollsData, ThrowOnError>) => (options?.client ?? client).get<ListPollsResponses, ListPollsErrors, ThrowOnError>({ url: '/v1/polls', ...options });
+
+/**
+ * Vote in a poll
+ *
+ * One vote per account, final. A single-answer poll takes exactly one option; a multiple-answer poll one or more.
+ */
+export const votePoll = <ThrowOnError extends boolean = false>(options: Options<VotePollData, ThrowOnError>) => (options.client ?? client).post<VotePollResponses, VotePollErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/polls/{pollId}/vote',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
 });
 
 /**
@@ -369,11 +419,21 @@ export const searchMedia = <ThrowOnError extends boolean = false>(options: Optio
 export const identifyDictionaryWord = <ThrowOnError extends boolean = false>(options: Options<IdentifyDictionaryWordData, ThrowOnError>) => (options.client ?? client).get<IdentifyDictionaryWordResponses, IdentifyDictionaryWordErrors, ThrowOnError>({ url: '/v1/dictionary/identify', ...options });
 
 /**
+ * Japanese words for an English meaning, for our own server only
+ *
+ * English → Japanese lookup (`eat` gives 食べる, 食う, 喫する…): the words whose
+ * English meanings contain the query, best first, in the word card's shape.
+ * Called by the frontend server, which caches it.
+ *
+ */
+export const reverseDictionaryLookup = <ThrowOnError extends boolean = false>(options: Options<ReverseDictionaryLookupData, ThrowOnError>) => (options.client ?? client).get<ReverseDictionaryLookupResponses, ReverseDictionaryLookupErrors, ThrowOnError>({ url: '/v1/dictionary/reverse', ...options });
+
+/**
  * Every jōyō and JLPT kanji, for our own server only
  *
  * The kanji index page's list: the 2,136 jōyō kanji and any other JLPT kanji,
- * each with its school grade, JLPT level, newspaper rank, one reading and one
- * meaning. Called by the frontend server, which caches it.
+ * each with its school grade, JLPT level, Kanji Kentei level, stroke count,
+ * newspaper rank, one reading and one meaning to show, and every reading and meaning to search. Called by the frontend server, which caches it.
  *
  */
 export const getDictionaryKanjiIndex = <ThrowOnError extends boolean = false>(options?: Options<GetDictionaryKanjiIndexData, ThrowOnError>) => (options?.client ?? client).get<GetDictionaryKanjiIndexResponses, GetDictionaryKanjiIndexErrors, ThrowOnError>({ url: '/v1/dictionary/kanji', ...options });
@@ -389,6 +449,60 @@ export const getDictionaryKanjiIndex = <ThrowOnError extends boolean = false>(op
  *
  */
 export const getDictionaryKanji = <ThrowOnError extends boolean = false>(options: Options<GetDictionaryKanjiData, ThrowOnError>) => (options.client ?? client).get<GetDictionaryKanjiResponses, GetDictionaryKanjiErrors, ThrowOnError>({ url: '/v1/dictionary/kanji/{character}', ...options });
+
+/**
+ * One kanji from the reader's own kanji dictionaries, for our own server only
+ *
+ * The reader's part of the kanji card: entries and frequencies from their enabled custom kanji dictionaries.
+ * Separate from the shared kanji card so that one stays cached for everyone. The frontend server forwards the
+ * reader's session cookie; without a session the answer is empty. Refused unless the request came through our own
+ * Nitro proxy.
+ *
+ */
+export const getDictionaryKanjiCustom = <ThrowOnError extends boolean = false>(options: Options<GetDictionaryKanjiCustomData, ThrowOnError>) => (options.client ?? client).get<GetDictionaryKanjiCustomResponses, GetDictionaryKanjiCustomErrors, ThrowOnError>({ url: '/v1/dictionary/kanji/{character}/custom', ...options });
+
+/**
+ * Every word of one JLPT level, for our own server only
+ *
+ * The vocabulary page's list: every word of a JLPT level with its usual spelling,
+ * reading, furigana, a short meaning and its rank in our corpus, plus how many words
+ * each level has. Called by the frontend server, which caches it.
+ *
+ */
+export const getDictionaryVocabulary = <ThrowOnError extends boolean = false>(options?: Options<GetDictionaryVocabularyData, ThrowOnError>) => (options?.client ?? client).get<GetDictionaryVocabularyResponses, GetDictionaryVocabularyErrors, ThrowOnError>({ url: '/v1/dictionary/vocabulary', ...options });
+
+/**
+ * One JLPT level's grammar lessons, for our own server only
+ *
+ * The grammar index page (task 57): a level's units in study order, each with
+ * its lessons (pattern, meaning) and how many served sentences each matches,
+ * plus how many lessons every level has. Called by the frontend server, which
+ * caches it.
+ *
+ */
+export const getGrammarIndex = <ThrowOnError extends boolean = false>(options?: Options<GetGrammarIndexData, ThrowOnError>) => (options?.client ?? client).get<GetGrammarIndexResponses, GetGrammarIndexErrors, ThrowOnError>({ url: '/v1/grammar', ...options });
+
+/**
+ * All searchable grammar points across JLPT and Non-JLPT levels, for our own server only
+ *
+ * Returns every grammar point available as a search filter across N5–N1 and
+ * Non-JLPT, including search-only points that do not yet have full lesson pages.
+ * Called by the frontend server, which caches it for the search bar popover.
+ *
+ */
+export const getGrammarSearchable = <ThrowOnError extends boolean = false>(options?: Options<GetGrammarSearchableData, ThrowOnError>) => (options?.client ?? client).get<GetGrammarSearchableResponses, GetGrammarSearchableErrors, ThrowOnError>({ url: '/v1/grammar/searchable', ...options });
+
+/**
+ * One grammar lesson with its sentences, for our own server only
+ *
+ * A grammar point's lesson (task 57): its text (English for now), its place in
+ * its unit and level, and real sentences its rule matched, each with the span
+ * of the grammar: one per structure row and usage example (by slot) and up to
+ * nine scenes. Only safe sentences with a scene are chosen. Called by the
+ * frontend server, which caches it.
+ *
+ */
+export const getGrammarLesson = <ThrowOnError extends boolean = false>(options: Options<GetGrammarLessonData, ThrowOnError>) => (options.client ?? client).get<GetGrammarLessonResponses, GetGrammarLessonErrors, ThrowOnError>({ url: '/v1/grammar/{slug}', ...options });
 
 /**
  * Get corpus statistics overview
@@ -1765,6 +1879,94 @@ export const updateAdminReport = <ThrowOnError extends boolean = false>(options:
 });
 
 /**
+ * List what admins did
+ *
+ * Newest first: role and quota changes, bans, sign-outs, deletions, Patreon
+ * unlinks and feedback triage.
+ *
+ */
+export const listAdminAuditLog = <ThrowOnError extends boolean = false>(options?: Options<ListAdminAuditLogData, ThrowOnError>) => (options?.client ?? client).get<ListAdminAuditLogResponses, ListAdminAuditLogErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/audit',
+    ...options
+});
+
+/**
+ * API usage by account for one billing period
+ *
+ * Accounts that called the API in the period, heaviest first, with the limit
+ * in force for each.
+ *
+ */
+export const getAdminApiUsage = <ThrowOnError extends boolean = false>(options?: Options<GetAdminApiUsageData, ThrowOnError>) => (options?.client ?? client).get<GetAdminApiUsageResponses, GetAdminApiUsageErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/api-usage',
+    ...options
+});
+
+/**
+ * Custom dictionary storage and imports
+ *
+ * Stored dictionary files by status and size, the accounts using the most
+ * indexed space, and imports that failed or stalled.
+ *
+ */
+export const getAdminDictionaries = <ThrowOnError extends boolean = false>(options?: Options<GetAdminDictionariesData, ThrowOnError>) => (options?.client ?? client).get<GetAdminDictionariesResponses, GetAdminDictionariesErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/dictionaries',
+    ...options
+});
+
+/**
+ * List feedback sent from the site
+ *
+ * Newest first. Reading the inbox does not touch the notification email each
+ * submission sends.
+ *
+ */
+export const listAdminFeedback = <ThrowOnError extends boolean = false>(options?: Options<ListAdminFeedbackData, ThrowOnError>) => (options?.client ?? client).get<ListAdminFeedbackResponses, ListAdminFeedbackErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/feedback',
+    ...options
+});
+
+/**
+ * Mark feedback handled or open again
+ *
+ * Marking it handled keeps the first handled time; reopening clears it.
+ *
+ */
+export const updateAdminFeedback = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminFeedbackData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminFeedbackResponses, UpdateAdminFeedbackErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/feedback/{feedbackId}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
  * Get current announcement
  *
  * Returns the current announcement if one is active. Public endpoint (no auth required).
@@ -1827,6 +2029,41 @@ export const listTiers = <ThrowOnError extends boolean = false>(options?: Option
 });
 
 /**
+ * Delete an account
+ *
+ * Permanently deletes the account and everything that cascades from it, the
+ * same as a reader deleting their own account. Refuses the caller's own
+ * account and admin accounts (demote first).
+ *
+ */
+export const deleteAdminUser = <ThrowOnError extends boolean = false>(options: Options<DeleteAdminUserData, ThrowOnError>) => (options.client ?? client).delete<DeleteAdminUserResponses, DeleteAdminUserErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/users/{userId}',
+    ...options
+});
+
+/**
+ * Read one account for the admin user panel
+ *
+ * The account, its quota state, Patreon and tracker links, live sessions and
+ * how much it has filed (reports, requests, feedback).
+ *
+ */
+export const getAdminUser = <ThrowOnError extends boolean = false>(options: Options<GetAdminUserData, ThrowOnError>) => (options.client ?? client).get<GetAdminUserResponses, GetAdminUserErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/users/{userId}',
+    ...options
+});
+
+/**
  * Read an account's quota state
  *
  * The tier, the override, the limit those resolve to, and how much of the
@@ -1866,6 +2103,43 @@ export const updateAdminUserQuota = <ThrowOnError extends boolean = false>(optio
 });
 
 /**
+ * Change an account's role
+ *
+ * Takes effect on the account's next request. Refuses the caller's own
+ * account so an admin cannot lock themselves out.
+ *
+ */
+export const updateAdminUserRole = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminUserRoleData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminUserRoleResponses, UpdateAdminUserRoleErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/users/{userId}/role',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Sign an account out everywhere
+ *
+ * Deletes every session of the account. API keys are not touched.
+ *
+ */
+export const revokeAdminUserSessions = <ThrowOnError extends boolean = false>(options: Options<RevokeAdminUserSessionsData, ThrowOnError>) => (options.client ?? client).delete<RevokeAdminUserSessionsResponses, RevokeAdminUserSessionsErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/users/{userId}/sessions',
+    ...options
+});
+
+/**
  * List content requests with requester and duplicate flags
  */
 export const listAdminContentRequests = <ThrowOnError extends boolean = false>(options?: Options<ListAdminContentRequestsData, ThrowOnError>) => (options?.client ?? client).get<ListAdminContentRequestsResponses, ListAdminContentRequestsErrors, ThrowOnError>({
@@ -1882,7 +2156,8 @@ export const listAdminContentRequests = <ThrowOnError extends boolean = false>(o
  * Change a content request
  *
  * Edits a request or moves it between statuses. Declining needs a reason, which readers see. Moving a request to
- * IN_PROGRESS or RELEASED emails everyone who voted for or boosted it (unless they opted out of request news).
+ * IN_PROGRESS or RELEASED emails everyone who voted for or boosted it (unless they opted out of request news), unless
+ * `notify` is false.
  *
  */
 export const updateAdminContentRequest = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminContentRequestData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminContentRequestResponses, UpdateAdminContentRequestErrors, ThrowOnError>({
@@ -1911,6 +2186,70 @@ export const mergeAdminContentRequest = <ThrowOnError extends boolean = false>(o
             type: 'apiKey'
         }],
     url: '/v1/admin/requests/{requestId}/merge',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List every poll with its counts
+ */
+export const listAdminPolls = <ThrowOnError extends boolean = false>(options?: Options<ListAdminPollsData, ThrowOnError>) => (options?.client ?? client).get<ListAdminPollsResponses, ListAdminPollsErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/polls',
+    ...options
+});
+
+/**
+ * Create a poll
+ */
+export const createAdminPoll = <ThrowOnError extends boolean = false>(options: Options<CreateAdminPollData, ThrowOnError>) => (options.client ?? client).post<CreateAdminPollResponses, CreateAdminPollErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/polls',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Delete a poll and its votes
+ */
+export const deleteAdminPoll = <ThrowOnError extends boolean = false>(options: Options<DeleteAdminPollData, ThrowOnError>) => (options.client ?? client).delete<DeleteAdminPollResponses, DeleteAdminPollErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/polls/{pollId}',
+    ...options
+});
+
+/**
+ * Change or close a poll
+ *
+ * The question and the close date can always change; `closeNow` closes the poll at once. Options, `multiple` and
+ * `audience` can only change while nobody has voted (409 otherwise).
+ *
+ */
+export const updateAdminPoll = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminPollData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminPollResponses, UpdateAdminPollErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/polls/{pollId}',
     ...options,
     headers: {
         'Content-Type': 'application/json',
@@ -2072,4 +2411,218 @@ export const liftAdminEmailSuppression = <ThrowOnError extends boolean = false>(
         'Content-Type': 'application/json',
         ...options.headers
     }
+});
+
+/**
+ * List all registered notification and email kinds with their runtime settings and 7-day volume
+ */
+export const listAdminNotificationSettings = <ThrowOnError extends boolean = false>(options?: Options<ListAdminNotificationSettingsData, ThrowOnError>) => (options?.client ?? client).get<ListAdminNotificationSettingsResponses, ListAdminNotificationSettingsErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/notification-settings',
+    ...options
+});
+
+/**
+ * Update runtime toggles, parameters, or template overrides for a notification/email kind
+ */
+export const updateAdminNotificationSetting = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminNotificationSettingData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminNotificationSettingResponses, UpdateAdminNotificationSettingErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/notification-settings/{kind}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Render a live HTML preview for an email template and optionally send a [TEST] email
+ */
+export const previewAdminEmailTemplate = <ThrowOnError extends boolean = false>(options: Options<PreviewAdminEmailTemplateData, ThrowOnError>) => (options.client ?? client).post<PreviewAdminEmailTemplateResponses, PreviewAdminEmailTemplateErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/notification-settings/{kind}/preview',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List recent official in-site notification broadcasts
+ */
+export const listAdminNotificationBroadcasts = <ThrowOnError extends boolean = false>(options?: Options<ListAdminNotificationBroadcastsData, ThrowOnError>) => (options?.client ?? client).get<ListAdminNotificationBroadcastsResponses, ListAdminNotificationBroadcastsErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/notifications/broadcasts',
+    ...options
+});
+
+/**
+ * Send an official in-site notification to one user, Patrons, or all users
+ */
+export const sendAdminNotificationBroadcast = <ThrowOnError extends boolean = false>(options: Options<SendAdminNotificationBroadcastData, ThrowOnError>) => (options.client ?? client).post<SendAdminNotificationBroadcastResponses, SendAdminNotificationBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/notifications/broadcasts',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List email broadcasts (drafts, sending, sent)
+ */
+export const listAdminEmailBroadcasts = <ThrowOnError extends boolean = false>(options?: Options<ListAdminEmailBroadcastsData, ThrowOnError>) => (options?.client ?? client).get<ListAdminEmailBroadcastsResponses, ListAdminEmailBroadcastsErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts',
+    ...options
+});
+
+/**
+ * Create a draft email broadcast
+ */
+export const createAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<CreateAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).post<CreateAdminEmailBroadcastResponses, CreateAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Estimate eligible opted-in recipient count for a broadcast audience
+ */
+export const estimateAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<EstimateAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).post<EstimateAdminEmailBroadcastResponses, EstimateAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/estimate',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Upload an inline image (base64 data URL) for use in email broadcasts
+ */
+export const uploadAdminEmailAsset = <ThrowOnError extends boolean = false>(options: Options<UploadAdminEmailAssetData, ThrowOnError>) => (options.client ?? client).post<UploadAdminEmailAssetResponses, UploadAdminEmailAssetErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/images',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Delete a draft email broadcast
+ */
+export const deleteAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<DeleteAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).delete<DeleteAdminEmailBroadcastResponses, DeleteAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/{broadcastId}',
+    ...options
+});
+
+/**
+ * Update a draft email broadcast
+ */
+export const updateAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<UpdateAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).patch<UpdateAdminEmailBroadcastResponses, UpdateAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/{broadcastId}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Send a [TEST] copy of an email broadcast to an admin email address
+ */
+export const testAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<TestAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).post<TestAdminEmailBroadcastResponses, TestAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/{broadcastId}/test',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Launch (or resume) sending an email broadcast via the rate-limited worker
+ */
+export const sendAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<SendAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).post<SendAdminEmailBroadcastResponses, SendAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/{broadcastId}/send',
+    ...options
+});
+
+/**
+ * Cancel an in-progress email broadcast between batches
+ */
+export const cancelAdminEmailBroadcast = <ThrowOnError extends boolean = false>(options: Options<CancelAdminEmailBroadcastData, ThrowOnError>) => (options.client ?? client).post<CancelAdminEmailBroadcastResponses, CancelAdminEmailBroadcastErrors, ThrowOnError>({
+    security: [{
+            in: 'cookie',
+            name: 'nadeshiko.session_token',
+            type: 'apiKey'
+        }],
+    url: '/v1/admin/email-broadcasts/{broadcastId}/cancel',
+    ...options
 });

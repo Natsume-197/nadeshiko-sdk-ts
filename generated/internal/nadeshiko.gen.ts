@@ -4,7 +4,7 @@ import { createClient as createApiClient, createConfig, type Client } from './cl
 import type { Auth } from './core/auth.gen';
 import type { ClientOptions } from './types.gen';
 import type * as Types from './types.gen';
-import { search, getSearchStats, searchWords, searchMedia, getStatsOverview, listMedia, getSegment, getSegmentContext, getMedia, listEpisodes, getEpisode, getMe, createUserApiKey, listExcludedMedia, addExcludedMedia, removeExcludedMedia, listFavoriteMedia, addFavoriteMedia, removeFavoriteMedia, listFamiliarMedia, listUserActivity, getUserActivityHeatmap, getUserActivityStats, listCollections, createCollection, getCollection, deleteCollection, addSegmentToCollection, searchCollectionSegments, removeSegmentFromCollection, listContentRequests, createContentRequest, getContentRequestAllowance, listMyContentRequests, withdrawContentRequest, voteContentRequest, unvoteContentRequest, boostContentRequest, listNotifications, getUnreadNotificationCount, markNotificationsRead, listWordWatches, setWordWatch, checkWordWatch, updateWordWatch, deleteWordWatch, identifyDictionaryWord, getDictionaryKanjiIndex, getDictionaryKanji, getCoveredWords, triggerCoveredWordsUpdate, createMedia, updateSegment, listSegmentRevisions, restoreSegmentRevision, updateMedia, deleteMedia, createEpisode, updateEpisode, deleteEpisode, listSegments, createSegment, createSegmentsBatch, moderateEpisodeSegments, getPatreonConnection, startPatreonLink, unlinkPatreon, completePatreonLink, getTrackerConnection, startTrackerLink, unlinkTracker, completeTrackerLink, syncTrackerConnection, updateTrackerSettings, listUserDictionaries, updateUserDictionaries, deleteUserDictionary, reserveUserDictionaryUpload, completeUserDictionaryUpload, clearFamiliarMedia, forgetFamiliarMedia, createUserReport, getUserPreferences, updateUserPreferences, trackUserActivity, deleteUserActivity, deleteUserActivityByDate, deleteUserActivityById, exportUserData, createFeedback, getFeedbackFormToken, unsubscribeFromEmail, getEmailPreferencesByToken, updateEmailPreferencesByToken, updateCollection, updateCollectionSegment, getCollectionStats, getAdminOverview, listAdminReports, batchUpdateAdminReports, bulkUpdateAdminReports, bulkDeleteAdminReports, updateAdminReport, deleteAdminReport, getAnnouncement, updateAnnouncement, getAdminUsersWithProviders, listTiers, getAdminUserQuota, updateAdminUserQuota, listAdminContentRequests, updateAdminContentRequest, mergeAdminContentRequest, getAdminPatreonOverview, refreshAllAdminPatreonConnections, unlinkAdminPatreonConnection, refreshAdminPatreonConnection, listAdminEmails, getAdminEmail, resendAdminEmail, listAdminEmailSuppressions, liftAdminEmailSuppression, type Options } from './sdk.gen';
+import { search, getSearchStats, searchWords, searchMedia, getStatsOverview, listMedia, getSegment, getSegmentContext, getMedia, listEpisodes, getEpisode, getMe, createUserApiKey, listExcludedMedia, addExcludedMedia, removeExcludedMedia, listFavoriteMedia, addFavoriteMedia, removeFavoriteMedia, listFamiliarMedia, listUserActivity, getUserActivityHeatmap, getUserActivityStats, listCollections, createCollection, getCollection, deleteCollection, addSegmentToCollection, searchCollectionSegments, removeSegmentFromCollection, listContentRequests, createContentRequest, getContentRequestAllowance, previewContentRequest, listMyContentRequests, withdrawContentRequest, voteContentRequest, unvoteContentRequest, boostContentRequest, listPolls, votePoll, listNotifications, getUnreadNotificationCount, markNotificationsRead, listWordWatches, setWordWatch, checkWordWatch, updateWordWatch, deleteWordWatch, identifyDictionaryWord, reverseDictionaryLookup, getDictionaryKanjiIndex, getDictionaryKanji, getDictionaryKanjiCustom, getDictionaryVocabulary, getGrammarIndex, getGrammarSearchable, getGrammarLesson, getCoveredWords, triggerCoveredWordsUpdate, createMedia, updateSegment, listSegmentRevisions, restoreSegmentRevision, updateMedia, deleteMedia, createEpisode, updateEpisode, deleteEpisode, listSegments, createSegment, createSegmentsBatch, moderateEpisodeSegments, getPatreonConnection, startPatreonLink, unlinkPatreon, completePatreonLink, getTrackerConnection, startTrackerLink, unlinkTracker, completeTrackerLink, syncTrackerConnection, updateTrackerSettings, listUserDictionaries, updateUserDictionaries, deleteUserDictionary, reserveUserDictionaryUpload, completeUserDictionaryUpload, clearFamiliarMedia, forgetFamiliarMedia, createUserReport, getUserPreferences, updateUserPreferences, trackUserActivity, deleteUserActivity, deleteUserActivityByDate, deleteUserActivityById, exportUserData, createFeedback, getFeedbackFormToken, unsubscribeFromEmail, getEmailPreferencesByToken, updateEmailPreferencesByToken, updateCollection, updateCollectionSegment, getCollectionStats, getAdminOverview, listAdminReports, batchUpdateAdminReports, bulkUpdateAdminReports, bulkDeleteAdminReports, updateAdminReport, deleteAdminReport, listAdminAuditLog, getAdminApiUsage, getAdminDictionaries, listAdminFeedback, updateAdminFeedback, getAnnouncement, updateAnnouncement, getAdminUsersWithProviders, listTiers, getAdminUser, deleteAdminUser, getAdminUserQuota, updateAdminUserQuota, updateAdminUserRole, revokeAdminUserSessions, listAdminContentRequests, updateAdminContentRequest, mergeAdminContentRequest, listAdminPolls, createAdminPoll, updateAdminPoll, deleteAdminPoll, getAdminPatreonOverview, refreshAllAdminPatreonConnections, unlinkAdminPatreonConnection, refreshAdminPatreonConnection, listAdminEmails, getAdminEmail, resendAdminEmail, listAdminEmailSuppressions, liftAdminEmailSuppression, listAdminNotificationSettings, updateAdminNotificationSetting, previewAdminEmailTemplate, listAdminNotificationBroadcasts, sendAdminNotificationBroadcast, listAdminEmailBroadcasts, createAdminEmailBroadcast, estimateAdminEmailBroadcast, uploadAdminEmailAsset, updateAdminEmailBroadcast, deleteAdminEmailBroadcast, testAdminEmailBroadcast, sendAdminEmailBroadcast, cancelAdminEmailBroadcast, type Options } from './sdk.gen';
 import { withRetry, type RetryOptions } from './retry';
 import { NadeshikoError, type NadeshikoProblemDetails } from './errors';
 import { flatPaginate } from './paginate';
@@ -190,6 +190,10 @@ export type NadeshikoClient = {
       (params: { throwOnError: false }): Promise<{ data: Types.GetContentRequestAllowanceResponse; response: Response; request: Request } | { error: Types.GetContentRequestAllowanceErrors; response: Response; request: Request }>;
       (): Promise<Types.GetContentRequestAllowanceResponse>;
     };
+    previewContentRequest: {
+      (params: NonNullable<Types.PreviewContentRequestData['body']> & { throwOnError: false }): Promise<{ data: Types.PreviewContentRequestResponse; response: Response; request: Request } | { error: Types.PreviewContentRequestErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.PreviewContentRequestData['body']>): Promise<Types.PreviewContentRequestResponse>;
+    };
     listMyContentRequests: {
       (params: NonNullable<Types.ListMyContentRequestsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListMyContentRequestsResponse; response: Response; request: Request } | { error: Types.ListMyContentRequestsErrors; response: Response; request: Request }>;
       (params?: NonNullable<Types.ListMyContentRequestsData['query']>): Promise<Types.ListMyContentRequestsResponse>;
@@ -213,6 +217,14 @@ export type NadeshikoClient = {
       (id: string): Promise<Types.BoostContentRequestResponse>;
       (params: Types.BoostContentRequestData['path'] & { throwOnError: false }): Promise<{ data: Types.BoostContentRequestResponse; response: Response; request: Request } | { error: Types.BoostContentRequestErrors; response: Response; request: Request }>;
       (params: Types.BoostContentRequestData['path']): Promise<Types.BoostContentRequestResponse>;
+    };
+    listPolls: {
+      (params: NonNullable<Types.ListPollsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListPollsResponse; response: Response; request: Request } | { error: Types.ListPollsErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ListPollsData['query']>): Promise<Types.ListPollsResponse>;
+    };
+    votePoll: {
+      (params: Types.VotePollData['path'] & NonNullable<Types.VotePollData['body']> & { throwOnError: false }): Promise<{ data: Types.VotePollResponse; response: Response; request: Request } | { error: Types.VotePollErrors; response: Response; request: Request }>;
+      (params: Types.VotePollData['path'] & NonNullable<Types.VotePollData['body']>): Promise<Types.VotePollResponse>;
     };
     listNotifications: {
       (params: NonNullable<Types.ListNotificationsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListNotificationsResponse; response: Response; request: Request } | { error: Types.ListNotificationsErrors; response: Response; request: Request }>;
@@ -252,6 +264,10 @@ export type NadeshikoClient = {
       (params: NonNullable<Types.IdentifyDictionaryWordData['query']> & { throwOnError: false }): Promise<{ data: Types.IdentifyDictionaryWordResponse; response: Response; request: Request } | { error: Types.IdentifyDictionaryWordErrors; response: Response; request: Request }>;
       (params?: NonNullable<Types.IdentifyDictionaryWordData['query']>): Promise<Types.IdentifyDictionaryWordResponse>;
     };
+    reverseDictionaryLookup: {
+      (params: NonNullable<Types.ReverseDictionaryLookupData['query']> & { throwOnError: false }): Promise<{ data: Types.ReverseDictionaryLookupResponse; response: Response; request: Request } | { error: Types.ReverseDictionaryLookupErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ReverseDictionaryLookupData['query']>): Promise<Types.ReverseDictionaryLookupResponse>;
+    };
     getDictionaryKanjiIndex: {
       (params: NonNullable<Types.GetDictionaryKanjiIndexData['query']> & { throwOnError: false }): Promise<{ data: Types.GetDictionaryKanjiIndexResponse; response: Response; request: Request } | { error: Types.GetDictionaryKanjiIndexErrors; response: Response; request: Request }>;
       (params?: NonNullable<Types.GetDictionaryKanjiIndexData['query']>): Promise<Types.GetDictionaryKanjiIndexResponse>;
@@ -260,6 +276,28 @@ export type NadeshikoClient = {
       (id: string): Promise<Types.GetDictionaryKanjiResponse>;
       (params: Types.GetDictionaryKanjiData['path'] & NonNullable<Types.GetDictionaryKanjiData['query']> & { throwOnError: false }): Promise<{ data: Types.GetDictionaryKanjiResponse; response: Response; request: Request } | { error: Types.GetDictionaryKanjiErrors; response: Response; request: Request }>;
       (params: Types.GetDictionaryKanjiData['path'] & NonNullable<Types.GetDictionaryKanjiData['query']>): Promise<Types.GetDictionaryKanjiResponse>;
+    };
+    getDictionaryKanjiCustom: {
+      (id: string): Promise<Types.GetDictionaryKanjiCustomResponse>;
+      (params: Types.GetDictionaryKanjiCustomData['path'] & { throwOnError: false }): Promise<{ data: Types.GetDictionaryKanjiCustomResponse; response: Response; request: Request } | { error: Types.GetDictionaryKanjiCustomErrors; response: Response; request: Request }>;
+      (params: Types.GetDictionaryKanjiCustomData['path']): Promise<Types.GetDictionaryKanjiCustomResponse>;
+    };
+    getDictionaryVocabulary: {
+      (params: NonNullable<Types.GetDictionaryVocabularyData['query']> & { throwOnError: false }): Promise<{ data: Types.GetDictionaryVocabularyResponse; response: Response; request: Request } | { error: Types.GetDictionaryVocabularyErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.GetDictionaryVocabularyData['query']>): Promise<Types.GetDictionaryVocabularyResponse>;
+    };
+    getGrammarIndex: {
+      (params: NonNullable<Types.GetGrammarIndexData['query']> & { throwOnError: false }): Promise<{ data: Types.GetGrammarIndexResponse; response: Response; request: Request } | { error: Types.GetGrammarIndexErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.GetGrammarIndexData['query']>): Promise<Types.GetGrammarIndexResponse>;
+    };
+    getGrammarSearchable: {
+      (params: { throwOnError: false }): Promise<{ data: Types.GetGrammarSearchableResponse; response: Response; request: Request } | { error: Types.GetGrammarSearchableErrors; response: Response; request: Request }>;
+      (): Promise<Types.GetGrammarSearchableResponse>;
+    };
+    getGrammarLesson: {
+      (id: string): Promise<Types.GetGrammarLessonResponse>;
+      (params: Types.GetGrammarLessonData['path'] & { throwOnError: false }): Promise<{ data: Types.GetGrammarLessonResponse; response: Response; request: Request } | { error: Types.GetGrammarLessonErrors; response: Response; request: Request }>;
+      (params: Types.GetGrammarLessonData['path']): Promise<Types.GetGrammarLessonResponse>;
     };
     getCoveredWords: {
       (params: NonNullable<Types.GetCoveredWordsData['query']> & { throwOnError: false }): Promise<{ data: Types.GetCoveredWordsResponse; response: Response; request: Request } | { error: Types.GetCoveredWordsErrors; response: Response; request: Request }>;
@@ -497,6 +535,26 @@ export type NadeshikoClient = {
       (params: Types.DeleteAdminReportData['path'] & { throwOnError: false }): Promise<{ data: Types.DeleteAdminReportResponse; response: Response; request: Request } | { error: Types.DeleteAdminReportErrors; response: Response; request: Request }>;
       (params: Types.DeleteAdminReportData['path']): Promise<Types.DeleteAdminReportResponse>;
     };
+    listAdminAuditLog: {
+      (params: NonNullable<Types.ListAdminAuditLogData['query']> & { throwOnError: false }): Promise<{ data: Types.ListAdminAuditLogResponse; response: Response; request: Request } | { error: Types.ListAdminAuditLogErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ListAdminAuditLogData['query']>): Promise<Types.ListAdminAuditLogResponse>;
+    };
+    getAdminApiUsage: {
+      (params: NonNullable<Types.GetAdminApiUsageData['query']> & { throwOnError: false }): Promise<{ data: Types.GetAdminApiUsageResponse; response: Response; request: Request } | { error: Types.GetAdminApiUsageErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.GetAdminApiUsageData['query']>): Promise<Types.GetAdminApiUsageResponse>;
+    };
+    getAdminDictionaries: {
+      (params: { throwOnError: false }): Promise<{ data: Types.GetAdminDictionariesResponse; response: Response; request: Request } | { error: Types.GetAdminDictionariesErrors; response: Response; request: Request }>;
+      (): Promise<Types.GetAdminDictionariesResponse>;
+    };
+    listAdminFeedback: {
+      (params: NonNullable<Types.ListAdminFeedbackData['query']> & { throwOnError: false }): Promise<{ data: Types.ListAdminFeedbackResponse; response: Response; request: Request } | { error: Types.ListAdminFeedbackErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ListAdminFeedbackData['query']>): Promise<Types.ListAdminFeedbackResponse>;
+    };
+    updateAdminFeedback: {
+      (params: Types.UpdateAdminFeedbackData['path'] & NonNullable<Types.UpdateAdminFeedbackData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminFeedbackResponse; response: Response; request: Request } | { error: Types.UpdateAdminFeedbackErrors; response: Response; request: Request }>;
+      (params: Types.UpdateAdminFeedbackData['path'] & NonNullable<Types.UpdateAdminFeedbackData['body']>): Promise<Types.UpdateAdminFeedbackResponse>;
+    };
     getAnnouncement: {
       (params: { throwOnError: false }): Promise<{ data: Types.GetAnnouncementResponse; response: Response; request: Request } | { error: Types.GetAnnouncementErrors; response: Response; request: Request }>;
       (): Promise<Types.GetAnnouncementResponse>;
@@ -513,6 +571,16 @@ export type NadeshikoClient = {
       (params: { throwOnError: false }): Promise<{ data: Types.ListTiersResponse; response: Response; request: Request } | { error: Types.ListTiersErrors; response: Response; request: Request }>;
       (): Promise<Types.ListTiersResponse>;
     };
+    getAdminUser: {
+      (id: number): Promise<Types.GetAdminUserResponse>;
+      (params: Types.GetAdminUserData['path'] & { throwOnError: false }): Promise<{ data: Types.GetAdminUserResponse; response: Response; request: Request } | { error: Types.GetAdminUserErrors; response: Response; request: Request }>;
+      (params: Types.GetAdminUserData['path']): Promise<Types.GetAdminUserResponse>;
+    };
+    deleteAdminUser: {
+      (id: number): Promise<Types.DeleteAdminUserResponse>;
+      (params: Types.DeleteAdminUserData['path'] & { throwOnError: false }): Promise<{ data: Types.DeleteAdminUserResponse; response: Response; request: Request } | { error: Types.DeleteAdminUserErrors; response: Response; request: Request }>;
+      (params: Types.DeleteAdminUserData['path']): Promise<Types.DeleteAdminUserResponse>;
+    };
     getAdminUserQuota: {
       (id: number): Promise<Types.GetAdminUserQuotaResponse>;
       (params: Types.GetAdminUserQuotaData['path'] & { throwOnError: false }): Promise<{ data: Types.GetAdminUserQuotaResponse; response: Response; request: Request } | { error: Types.GetAdminUserQuotaErrors; response: Response; request: Request }>;
@@ -522,6 +590,15 @@ export type NadeshikoClient = {
       (id: number): Promise<Types.UpdateAdminUserQuotaResponse>;
       (params: Types.UpdateAdminUserQuotaData['path'] & NonNullable<Types.UpdateAdminUserQuotaData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminUserQuotaResponse; response: Response; request: Request } | { error: Types.UpdateAdminUserQuotaErrors; response: Response; request: Request }>;
       (params: Types.UpdateAdminUserQuotaData['path'] & NonNullable<Types.UpdateAdminUserQuotaData['body']>): Promise<Types.UpdateAdminUserQuotaResponse>;
+    };
+    updateAdminUserRole: {
+      (params: Types.UpdateAdminUserRoleData['path'] & NonNullable<Types.UpdateAdminUserRoleData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminUserRoleResponse; response: Response; request: Request } | { error: Types.UpdateAdminUserRoleErrors; response: Response; request: Request }>;
+      (params: Types.UpdateAdminUserRoleData['path'] & NonNullable<Types.UpdateAdminUserRoleData['body']>): Promise<Types.UpdateAdminUserRoleResponse>;
+    };
+    revokeAdminUserSessions: {
+      (id: number): Promise<Types.RevokeAdminUserSessionsResponse>;
+      (params: Types.RevokeAdminUserSessionsData['path'] & { throwOnError: false }): Promise<{ data: Types.RevokeAdminUserSessionsResponse; response: Response; request: Request } | { error: Types.RevokeAdminUserSessionsErrors; response: Response; request: Request }>;
+      (params: Types.RevokeAdminUserSessionsData['path']): Promise<Types.RevokeAdminUserSessionsResponse>;
     };
     listAdminContentRequests: {
       (params: NonNullable<Types.ListAdminContentRequestsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListAdminContentRequestsResponse; response: Response; request: Request } | { error: Types.ListAdminContentRequestsErrors; response: Response; request: Request }>;
@@ -535,6 +612,24 @@ export type NadeshikoClient = {
     mergeAdminContentRequest: {
       (params: Types.MergeAdminContentRequestData['path'] & NonNullable<Types.MergeAdminContentRequestData['body']> & { throwOnError: false }): Promise<{ data: Types.MergeAdminContentRequestResponse; response: Response; request: Request } | { error: Types.MergeAdminContentRequestErrors; response: Response; request: Request }>;
       (params: Types.MergeAdminContentRequestData['path'] & NonNullable<Types.MergeAdminContentRequestData['body']>): Promise<Types.MergeAdminContentRequestResponse>;
+    };
+    listAdminPolls: {
+      (params: NonNullable<Types.ListAdminPollsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListAdminPollsResponse; response: Response; request: Request } | { error: Types.ListAdminPollsErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ListAdminPollsData['query']>): Promise<Types.ListAdminPollsResponse>;
+    };
+    createAdminPoll: {
+      (params: NonNullable<Types.CreateAdminPollData['body']> & { throwOnError: false }): Promise<{ data: Types.CreateAdminPollResponse; response: Response; request: Request } | { error: Types.CreateAdminPollErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.CreateAdminPollData['body']>): Promise<Types.CreateAdminPollResponse>;
+    };
+    updateAdminPoll: {
+      (id: string): Promise<Types.UpdateAdminPollResponse>;
+      (params: Types.UpdateAdminPollData['path'] & NonNullable<Types.UpdateAdminPollData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminPollResponse; response: Response; request: Request } | { error: Types.UpdateAdminPollErrors; response: Response; request: Request }>;
+      (params: Types.UpdateAdminPollData['path'] & NonNullable<Types.UpdateAdminPollData['body']>): Promise<Types.UpdateAdminPollResponse>;
+    };
+    deleteAdminPoll: {
+      (id: string): Promise<Types.DeleteAdminPollResponse>;
+      (params: Types.DeleteAdminPollData['path'] & { throwOnError: false }): Promise<{ data: Types.DeleteAdminPollResponse; response: Response; request: Request } | { error: Types.DeleteAdminPollErrors; response: Response; request: Request }>;
+      (params: Types.DeleteAdminPollData['path']): Promise<Types.DeleteAdminPollResponse>;
     };
     getAdminPatreonOverview: {
       (params: NonNullable<Types.GetAdminPatreonOverviewData['query']> & { throwOnError: false }): Promise<{ data: Types.GetAdminPatreonOverviewResponse; response: Response; request: Request } | { error: Types.GetAdminPatreonOverviewErrors; response: Response; request: Request }>;
@@ -576,6 +671,69 @@ export type NadeshikoClient = {
       (params: NonNullable<Types.LiftAdminEmailSuppressionData['body']> & { throwOnError: false }): Promise<{ data: Types.LiftAdminEmailSuppressionResponse; response: Response; request: Request } | { error: Types.LiftAdminEmailSuppressionErrors; response: Response; request: Request }>;
       (params: NonNullable<Types.LiftAdminEmailSuppressionData['body']>): Promise<Types.LiftAdminEmailSuppressionResponse>;
     };
+    listAdminNotificationSettings: {
+      (params: { throwOnError: false }): Promise<{ data: Types.ListAdminNotificationSettingsResponse; response: Response; request: Request } | { error: Types.ListAdminNotificationSettingsErrors; response: Response; request: Request }>;
+      (): Promise<Types.ListAdminNotificationSettingsResponse>;
+    };
+    updateAdminNotificationSetting: {
+      (id: string): Promise<Types.UpdateAdminNotificationSettingResponse>;
+      (params: Types.UpdateAdminNotificationSettingData['path'] & NonNullable<Types.UpdateAdminNotificationSettingData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminNotificationSettingResponse; response: Response; request: Request } | { error: Types.UpdateAdminNotificationSettingErrors; response: Response; request: Request }>;
+      (params: Types.UpdateAdminNotificationSettingData['path'] & NonNullable<Types.UpdateAdminNotificationSettingData['body']>): Promise<Types.UpdateAdminNotificationSettingResponse>;
+    };
+    previewAdminEmailTemplate: {
+      (id: string): Promise<Types.PreviewAdminEmailTemplateResponse>;
+      (params: Types.PreviewAdminEmailTemplateData['path'] & NonNullable<Types.PreviewAdminEmailTemplateData['body']> & { throwOnError: false }): Promise<{ data: Types.PreviewAdminEmailTemplateResponse; response: Response; request: Request } | { error: Types.PreviewAdminEmailTemplateErrors; response: Response; request: Request }>;
+      (params: Types.PreviewAdminEmailTemplateData['path'] & NonNullable<Types.PreviewAdminEmailTemplateData['body']>): Promise<Types.PreviewAdminEmailTemplateResponse>;
+    };
+    listAdminNotificationBroadcasts: {
+      (params: NonNullable<Types.ListAdminNotificationBroadcastsData['query']> & { throwOnError: false }): Promise<{ data: Types.ListAdminNotificationBroadcastsResponse; response: Response; request: Request } | { error: Types.ListAdminNotificationBroadcastsErrors; response: Response; request: Request }>;
+      (params?: NonNullable<Types.ListAdminNotificationBroadcastsData['query']>): Promise<Types.ListAdminNotificationBroadcastsResponse>;
+    };
+    sendAdminNotificationBroadcast: {
+      (params: NonNullable<Types.SendAdminNotificationBroadcastData['body']> & { throwOnError: false }): Promise<{ data: Types.SendAdminNotificationBroadcastResponse; response: Response; request: Request } | { error: Types.SendAdminNotificationBroadcastErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.SendAdminNotificationBroadcastData['body']>): Promise<Types.SendAdminNotificationBroadcastResponse>;
+    };
+    listAdminEmailBroadcasts: {
+      (params: { throwOnError: false }): Promise<{ data: Types.ListAdminEmailBroadcastsResponse; response: Response; request: Request } | { error: Types.ListAdminEmailBroadcastsErrors; response: Response; request: Request }>;
+      (): Promise<Types.ListAdminEmailBroadcastsResponse>;
+    };
+    createAdminEmailBroadcast: {
+      (params: NonNullable<Types.CreateAdminEmailBroadcastData['body']> & { throwOnError: false }): Promise<{ data: Types.CreateAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.CreateAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.CreateAdminEmailBroadcastData['body']>): Promise<Types.CreateAdminEmailBroadcastResponse>;
+    };
+    estimateAdminEmailBroadcast: {
+      (params: NonNullable<Types.EstimateAdminEmailBroadcastData['body']> & { throwOnError: false }): Promise<{ data: Types.EstimateAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.EstimateAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.EstimateAdminEmailBroadcastData['body']>): Promise<Types.EstimateAdminEmailBroadcastResponse>;
+    };
+    uploadAdminEmailAsset: {
+      (params: NonNullable<Types.UploadAdminEmailAssetData['body']> & { throwOnError: false }): Promise<{ data: Types.UploadAdminEmailAssetResponse; response: Response; request: Request } | { error: Types.UploadAdminEmailAssetErrors; response: Response; request: Request }>;
+      (params: NonNullable<Types.UploadAdminEmailAssetData['body']>): Promise<Types.UploadAdminEmailAssetResponse>;
+    };
+    updateAdminEmailBroadcast: {
+      (id: string): Promise<Types.UpdateAdminEmailBroadcastResponse>;
+      (params: Types.UpdateAdminEmailBroadcastData['path'] & NonNullable<Types.UpdateAdminEmailBroadcastData['body']> & { throwOnError: false }): Promise<{ data: Types.UpdateAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.UpdateAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: Types.UpdateAdminEmailBroadcastData['path'] & NonNullable<Types.UpdateAdminEmailBroadcastData['body']>): Promise<Types.UpdateAdminEmailBroadcastResponse>;
+    };
+    deleteAdminEmailBroadcast: {
+      (id: string): Promise<Types.DeleteAdminEmailBroadcastResponse>;
+      (params: Types.DeleteAdminEmailBroadcastData['path'] & { throwOnError: false }): Promise<{ data: Types.DeleteAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.DeleteAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: Types.DeleteAdminEmailBroadcastData['path']): Promise<Types.DeleteAdminEmailBroadcastResponse>;
+    };
+    testAdminEmailBroadcast: {
+      (id: string): Promise<Types.TestAdminEmailBroadcastResponse>;
+      (params: Types.TestAdminEmailBroadcastData['path'] & NonNullable<Types.TestAdminEmailBroadcastData['body']> & { throwOnError: false }): Promise<{ data: Types.TestAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.TestAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: Types.TestAdminEmailBroadcastData['path'] & NonNullable<Types.TestAdminEmailBroadcastData['body']>): Promise<Types.TestAdminEmailBroadcastResponse>;
+    };
+    sendAdminEmailBroadcast: {
+      (id: string): Promise<Types.SendAdminEmailBroadcastResponse>;
+      (params: Types.SendAdminEmailBroadcastData['path'] & { throwOnError: false }): Promise<{ data: Types.SendAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.SendAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: Types.SendAdminEmailBroadcastData['path']): Promise<Types.SendAdminEmailBroadcastResponse>;
+    };
+    cancelAdminEmailBroadcast: {
+      (id: string): Promise<Types.CancelAdminEmailBroadcastResponse>;
+      (params: Types.CancelAdminEmailBroadcastData['path'] & { throwOnError: false }): Promise<{ data: Types.CancelAdminEmailBroadcastResponse; response: Response; request: Request } | { error: Types.CancelAdminEmailBroadcastErrors; response: Response; request: Request }>;
+      (params: Types.CancelAdminEmailBroadcastData['path']): Promise<Types.CancelAdminEmailBroadcastResponse>;
+    };
   };
 
 const defaultSessionTokenGetter = (): string | undefined => {
@@ -604,7 +762,7 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
 
   const clientInstance = createApiClient(createConfig<ClientOptions>({
     baseUrl,
-    headers: { 'User-Agent': 'nadeshiko-sdk-ts/2.6.0', ...config.headers },
+    headers: { 'User-Agent': 'nadeshiko-sdk-ts/3.0.0', ...config.headers },
     fetch: withRetry(globalThis.fetch, config.retryOptions) as typeof fetch,
     auth: (auth: Auth) => {
       if (auth.in === 'cookie') {
@@ -907,6 +1065,12 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
+  const _previewContentRequest = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = previewContentRequest({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
   const _listMyContentRequests = (params?: any) => {
     const { throwOnError: tOE, ...query } = params ?? {};
     const p = listMyContentRequests({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
@@ -950,6 +1114,18 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     const params = paramsOrId;
     const { throwOnError: tOE, requestId } = params ?? {};
     const p = boostContentRequest({ path: { requestId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _listPolls = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = listPolls({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _votePoll = (params?: any) => {
+    const { throwOnError: tOE, pollId, ...body } = params ?? {};
+    const p = votePoll({ path: { pollId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
@@ -1015,6 +1191,12 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
+  const _reverseDictionaryLookup = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = reverseDictionaryLookup({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
   const _getDictionaryKanjiIndex = (params?: any) => {
     const { throwOnError: tOE, ...query } = params ?? {};
     const p = getDictionaryKanjiIndex({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
@@ -1028,6 +1210,44 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     const params = paramsOrId;
     const { throwOnError: tOE, character, ...query } = params ?? {};
     const p = getDictionaryKanji({ path: { character }, ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getDictionaryKanjiCustom = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return getDictionaryKanjiCustom({ throwOnError: true, path: { character: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, character } = params ?? {};
+    const p = getDictionaryKanjiCustom({ path: { character }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getDictionaryVocabulary = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = getDictionaryVocabulary({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getGrammarIndex = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = getGrammarIndex({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getGrammarSearchable = (params?: any) => {
+    const tOE = params?.throwOnError;
+    const p = getGrammarSearchable({ client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getGrammarLesson = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return getGrammarLesson({ throwOnError: true, path: { slug: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, slug } = params ?? {};
+    const p = getGrammarLesson({ path: { slug }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
@@ -1435,6 +1655,36 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
+  const _listAdminAuditLog = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = listAdminAuditLog({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getAdminApiUsage = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = getAdminApiUsage({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _getAdminDictionaries = (params?: any) => {
+    const tOE = params?.throwOnError;
+    const p = getAdminDictionaries({ client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _listAdminFeedback = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = listAdminFeedback({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _updateAdminFeedback = (params?: any) => {
+    const { throwOnError: tOE, feedbackId, ...body } = params ?? {};
+    const p = updateAdminFeedback({ path: { feedbackId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
   const _getAnnouncement = (params?: any) => {
     const tOE = params?.throwOnError;
     const p = getAnnouncement({ client: clientInstance, throwOnError: tOE === false ? false : true } as any);
@@ -1459,6 +1709,26 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
+  const _getAdminUser = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'number') {
+      return getAdminUser({ throwOnError: true, path: { userId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, userId } = params ?? {};
+    const p = getAdminUser({ path: { userId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _deleteAdminUser = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'number') {
+      return deleteAdminUser({ throwOnError: true, path: { userId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, userId } = params ?? {};
+    const p = deleteAdminUser({ path: { userId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
   const _getAdminUserQuota = (paramsOrId?: any) => {
     if (typeof paramsOrId === 'number') {
       return getAdminUserQuota({ throwOnError: true, path: { userId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
@@ -1476,6 +1746,22 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     const params = paramsOrId;
     const { throwOnError: tOE, userId, ...body } = params ?? {};
     const p = updateAdminUserQuota({ path: { userId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _updateAdminUserRole = (params?: any) => {
+    const { throwOnError: tOE, userId, ...body } = params ?? {};
+    const p = updateAdminUserRole({ path: { userId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _revokeAdminUserSessions = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'number') {
+      return revokeAdminUserSessions({ throwOnError: true, path: { userId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, userId } = params ?? {};
+    const p = revokeAdminUserSessions({ path: { userId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
@@ -1498,6 +1784,38 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
   const _mergeAdminContentRequest = (params?: any) => {
     const { throwOnError: tOE, requestId, ...body } = params ?? {};
     const p = mergeAdminContentRequest({ path: { requestId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _listAdminPolls = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = listAdminPolls({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _createAdminPoll = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = createAdminPoll({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _updateAdminPoll = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return updateAdminPoll({ throwOnError: true, path: { pollId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, pollId, ...body } = params ?? {};
+    const p = updateAdminPoll({ path: { pollId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _deleteAdminPoll = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return deleteAdminPoll({ throwOnError: true, path: { pollId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, pollId } = params ?? {};
+    const p = deleteAdminPoll({ path: { pollId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
@@ -1571,6 +1889,118 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     return tOE === false ? p : p.then((r: any) => r.data);
   };
 
+  const _listAdminNotificationSettings = (params?: any) => {
+    const tOE = params?.throwOnError;
+    const p = listAdminNotificationSettings({ client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _updateAdminNotificationSetting = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return updateAdminNotificationSetting({ throwOnError: true, path: { kind: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, kind, ...body } = params ?? {};
+    const p = updateAdminNotificationSetting({ path: { kind }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _previewAdminEmailTemplate = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return previewAdminEmailTemplate({ throwOnError: true, path: { kind: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, kind, ...body } = params ?? {};
+    const p = previewAdminEmailTemplate({ path: { kind }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _listAdminNotificationBroadcasts = (params?: any) => {
+    const { throwOnError: tOE, ...query } = params ?? {};
+    const p = listAdminNotificationBroadcasts({ ...(Object.keys(query).length > 0 ? { query } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _sendAdminNotificationBroadcast = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = sendAdminNotificationBroadcast({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _listAdminEmailBroadcasts = (params?: any) => {
+    const tOE = params?.throwOnError;
+    const p = listAdminEmailBroadcasts({ client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _createAdminEmailBroadcast = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = createAdminEmailBroadcast({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _estimateAdminEmailBroadcast = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = estimateAdminEmailBroadcast({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _uploadAdminEmailAsset = (params?: any) => {
+    const { throwOnError: tOE, ...body } = params ?? {};
+    const p = uploadAdminEmailAsset({ ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _updateAdminEmailBroadcast = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return updateAdminEmailBroadcast({ throwOnError: true, path: { broadcastId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, broadcastId, ...body } = params ?? {};
+    const p = updateAdminEmailBroadcast({ path: { broadcastId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _deleteAdminEmailBroadcast = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return deleteAdminEmailBroadcast({ throwOnError: true, path: { broadcastId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, broadcastId } = params ?? {};
+    const p = deleteAdminEmailBroadcast({ path: { broadcastId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _testAdminEmailBroadcast = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return testAdminEmailBroadcast({ throwOnError: true, path: { broadcastId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, broadcastId, ...body } = params ?? {};
+    const p = testAdminEmailBroadcast({ path: { broadcastId }, ...(Object.keys(body).length > 0 ? { body } : {}), client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _sendAdminEmailBroadcast = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return sendAdminEmailBroadcast({ throwOnError: true, path: { broadcastId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, broadcastId } = params ?? {};
+    const p = sendAdminEmailBroadcast({ path: { broadcastId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
+  const _cancelAdminEmailBroadcast = (paramsOrId?: any) => {
+    if (typeof paramsOrId === 'string') {
+      return cancelAdminEmailBroadcast({ throwOnError: true, path: { broadcastId: paramsOrId }, client: clientInstance } as any).then((r: any) => r.data);
+    }
+    const params = paramsOrId;
+    const { throwOnError: tOE, broadcastId } = params ?? {};
+    const p = cancelAdminEmailBroadcast({ path: { broadcastId }, client: clientInstance, throwOnError: tOE === false ? false : true } as any);
+    return tOE === false ? p : p.then((r: any) => r.data);
+  };
+
   return {
     client: clientInstance,
     search: _search,
@@ -1606,11 +2036,14 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     listContentRequests: _listContentRequests,
     createContentRequest: _createContentRequest,
     getContentRequestAllowance: _getContentRequestAllowance,
+    previewContentRequest: _previewContentRequest,
     listMyContentRequests: _listMyContentRequests,
     withdrawContentRequest: _withdrawContentRequest,
     voteContentRequest: _voteContentRequest,
     unvoteContentRequest: _unvoteContentRequest,
     boostContentRequest: _boostContentRequest,
+    listPolls: _listPolls,
+    votePoll: _votePoll,
     listNotifications: _listNotifications,
     getUnreadNotificationCount: _getUnreadNotificationCount,
     markNotificationsRead: _markNotificationsRead,
@@ -1620,8 +2053,14 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     updateWordWatch: _updateWordWatch,
     deleteWordWatch: _deleteWordWatch,
     identifyDictionaryWord: _identifyDictionaryWord,
+    reverseDictionaryLookup: _reverseDictionaryLookup,
     getDictionaryKanjiIndex: _getDictionaryKanjiIndex,
     getDictionaryKanji: _getDictionaryKanji,
+    getDictionaryKanjiCustom: _getDictionaryKanjiCustom,
+    getDictionaryVocabulary: _getDictionaryVocabulary,
+    getGrammarIndex: _getGrammarIndex,
+    getGrammarSearchable: _getGrammarSearchable,
+    getGrammarLesson: _getGrammarLesson,
     getCoveredWords: _getCoveredWords,
     triggerCoveredWordsUpdate: _triggerCoveredWordsUpdate,
     createMedia: _createMedia,
@@ -1677,15 +2116,28 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     bulkDeleteAdminReports: _bulkDeleteAdminReports,
     updateAdminReport: _updateAdminReport,
     deleteAdminReport: _deleteAdminReport,
+    listAdminAuditLog: _listAdminAuditLog,
+    getAdminApiUsage: _getAdminApiUsage,
+    getAdminDictionaries: _getAdminDictionaries,
+    listAdminFeedback: _listAdminFeedback,
+    updateAdminFeedback: _updateAdminFeedback,
     getAnnouncement: _getAnnouncement,
     updateAnnouncement: _updateAnnouncement,
     getAdminUsersWithProviders: _getAdminUsersWithProviders,
     listTiers: _listTiers,
+    getAdminUser: _getAdminUser,
+    deleteAdminUser: _deleteAdminUser,
     getAdminUserQuota: _getAdminUserQuota,
     updateAdminUserQuota: _updateAdminUserQuota,
+    updateAdminUserRole: _updateAdminUserRole,
+    revokeAdminUserSessions: _revokeAdminUserSessions,
     listAdminContentRequests: _listAdminContentRequests,
     updateAdminContentRequest: _updateAdminContentRequest,
     mergeAdminContentRequest: _mergeAdminContentRequest,
+    listAdminPolls: _listAdminPolls,
+    createAdminPoll: _createAdminPoll,
+    updateAdminPoll: _updateAdminPoll,
+    deleteAdminPoll: _deleteAdminPoll,
     getAdminPatreonOverview: _getAdminPatreonOverview,
     refreshAllAdminPatreonConnections: _refreshAllAdminPatreonConnections,
     unlinkAdminPatreonConnection: _unlinkAdminPatreonConnection,
@@ -1695,6 +2147,20 @@ export function createNadeshikoClient(config: NadeshikoConfig): NadeshikoClient 
     resendAdminEmail: _resendAdminEmail,
     listAdminEmailSuppressions: _listAdminEmailSuppressions,
     liftAdminEmailSuppression: _liftAdminEmailSuppression,
+    listAdminNotificationSettings: _listAdminNotificationSettings,
+    updateAdminNotificationSetting: _updateAdminNotificationSetting,
+    previewAdminEmailTemplate: _previewAdminEmailTemplate,
+    listAdminNotificationBroadcasts: _listAdminNotificationBroadcasts,
+    sendAdminNotificationBroadcast: _sendAdminNotificationBroadcast,
+    listAdminEmailBroadcasts: _listAdminEmailBroadcasts,
+    createAdminEmailBroadcast: _createAdminEmailBroadcast,
+    estimateAdminEmailBroadcast: _estimateAdminEmailBroadcast,
+    uploadAdminEmailAsset: _uploadAdminEmailAsset,
+    updateAdminEmailBroadcast: _updateAdminEmailBroadcast,
+    deleteAdminEmailBroadcast: _deleteAdminEmailBroadcast,
+    testAdminEmailBroadcast: _testAdminEmailBroadcast,
+    sendAdminEmailBroadcast: _sendAdminEmailBroadcast,
+    cancelAdminEmailBroadcast: _cancelAdminEmailBroadcast,
   } as NadeshikoClient;
 }
 

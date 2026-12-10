@@ -2,7 +2,7 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AddExcludedMediaData, AddExcludedMediaErrors, AddExcludedMediaResponses, AddFavoriteMediaData, AddFavoriteMediaErrors, AddFavoriteMediaResponses, AddSegmentToCollectionData, AddSegmentToCollectionErrors, AddSegmentToCollectionResponses, BatchUpdateAdminReportsData, BatchUpdateAdminReportsErrors, BatchUpdateAdminReportsResponses, BoostContentRequestData, BoostContentRequestErrors, BoostContentRequestResponses, BulkDeleteAdminReportsData, BulkDeleteAdminReportsErrors, BulkDeleteAdminReportsResponses, BulkUpdateAdminReportsData, BulkUpdateAdminReportsErrors, BulkUpdateAdminReportsResponses, CheckWordWatchData, CheckWordWatchErrors, CheckWordWatchResponses, ClearFamiliarMediaData, ClearFamiliarMediaErrors, ClearFamiliarMediaResponses, CompletePatreonLinkData, CompletePatreonLinkErrors, CompletePatreonLinkResponses, CompleteTrackerLinkData, CompleteTrackerLinkErrors, CompleteTrackerLinkResponses, CompleteUserDictionaryUploadData, CompleteUserDictionaryUploadErrors, CompleteUserDictionaryUploadResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateContentRequestData, CreateContentRequestErrors, CreateContentRequestResponses, CreateEpisodeData, CreateEpisodeErrors, CreateEpisodeResponses, CreateFeedbackData, CreateFeedbackErrors, CreateFeedbackResponses, CreateMediaData, CreateMediaErrors, CreateMediaResponses, CreateSegmentData, CreateSegmentErrors, CreateSegmentResponses, CreateSegmentsBatchData, CreateSegmentsBatchErrors, CreateSegmentsBatchResponses, CreateUserApiKeyData, CreateUserApiKeyErrors, CreateUserApiKeyResponses, CreateUserReportData, CreateUserReportErrors, CreateUserReportResponses, DeleteAdminReportData, DeleteAdminReportErrors, DeleteAdminReportResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteEpisodeData, DeleteEpisodeErrors, DeleteEpisodeResponses, DeleteMediaData, DeleteMediaErrors, DeleteMediaResponses, DeleteUserActivityByDateData, DeleteUserActivityByDateErrors, DeleteUserActivityByDateResponses, DeleteUserActivityByIdData, DeleteUserActivityByIdErrors, DeleteUserActivityByIdResponses, DeleteUserActivityData, DeleteUserActivityErrors, DeleteUserActivityResponses, DeleteUserDictionaryData, DeleteUserDictionaryErrors, DeleteUserDictionaryResponses, DeleteWordWatchData, DeleteWordWatchErrors, DeleteWordWatchResponses, ExportUserDataData, ExportUserDataErrors, ExportUserDataResponses, ForgetFamiliarMediaData, ForgetFamiliarMediaErrors, ForgetFamiliarMediaResponses, GetAdminEmailData, GetAdminEmailErrors, GetAdminEmailResponses, GetAdminOverviewData, GetAdminOverviewErrors, GetAdminOverviewResponses, GetAdminPatreonOverviewData, GetAdminPatreonOverviewErrors, GetAdminPatreonOverviewResponses, GetAdminUserQuotaData, GetAdminUserQuotaErrors, GetAdminUserQuotaResponses, GetAdminUsersWithProvidersData, GetAdminUsersWithProvidersErrors, GetAdminUsersWithProvidersResponses, GetAnnouncementData, GetAnnouncementErrors, GetAnnouncementResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCollectionStatsData, GetCollectionStatsErrors, GetCollectionStatsResponses, GetContentRequestAllowanceData, GetContentRequestAllowanceErrors, GetContentRequestAllowanceResponses, GetCoveredWordsData, GetCoveredWordsErrors, GetCoveredWordsResponses, GetDictionaryKanjiData, GetDictionaryKanjiErrors, GetDictionaryKanjiIndexData, GetDictionaryKanjiIndexErrors, GetDictionaryKanjiIndexResponses, GetDictionaryKanjiResponses, GetEmailPreferencesByTokenData, GetEmailPreferencesByTokenErrors, GetEmailPreferencesByTokenResponses, GetEpisodeData, GetEpisodeErrors, GetEpisodeResponses, GetFeedbackFormTokenData, GetFeedbackFormTokenErrors, GetFeedbackFormTokenResponses, GetMeData, GetMediaData, GetMediaErrors, GetMediaResponses, GetMeErrors, GetMeResponses, GetPatreonConnectionData, GetPatreonConnectionErrors, GetPatreonConnectionResponses, GetSearchStatsData, GetSearchStatsErrors, GetSearchStatsResponses, GetSegmentContextData, GetSegmentContextErrors, GetSegmentContextResponses, GetSegmentData, GetSegmentErrors, GetSegmentResponses, GetStatsOverviewData, GetStatsOverviewErrors, GetStatsOverviewResponses, GetTrackerConnectionData, GetTrackerConnectionErrors, GetTrackerConnectionResponses, GetUnreadNotificationCountData, GetUnreadNotificationCountErrors, GetUnreadNotificationCountResponses, GetUserActivityHeatmapData, GetUserActivityHeatmapErrors, GetUserActivityHeatmapResponses, GetUserActivityStatsData, GetUserActivityStatsErrors, GetUserActivityStatsResponses, GetUserPreferencesData, GetUserPreferencesErrors, GetUserPreferencesResponses, IdentifyDictionaryWordData, IdentifyDictionaryWordErrors, IdentifyDictionaryWordResponses, LiftAdminEmailSuppressionData, LiftAdminEmailSuppressionErrors, LiftAdminEmailSuppressionResponses, ListAdminContentRequestsData, ListAdminContentRequestsErrors, ListAdminContentRequestsResponses, ListAdminEmailsData, ListAdminEmailsErrors, ListAdminEmailsResponses, ListAdminEmailSuppressionsData, ListAdminEmailSuppressionsErrors, ListAdminEmailSuppressionsResponses, ListAdminReportsData, ListAdminReportsErrors, ListAdminReportsResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListContentRequestsData, ListContentRequestsErrors, ListContentRequestsResponses, ListEpisodesData, ListEpisodesErrors, ListEpisodesResponses, ListExcludedMediaData, ListExcludedMediaErrors, ListExcludedMediaResponses, ListFamiliarMediaData, ListFamiliarMediaErrors, ListFamiliarMediaResponses, ListFavoriteMediaData, ListFavoriteMediaErrors, ListFavoriteMediaResponses, ListMediaData, ListMediaErrors, ListMediaResponses, ListMyContentRequestsData, ListMyContentRequestsErrors, ListMyContentRequestsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListSegmentRevisionsData, ListSegmentRevisionsErrors, ListSegmentRevisionsResponses, ListSegmentsData, ListSegmentsErrors, ListSegmentsResponses, ListTiersData, ListTiersErrors, ListTiersResponses, ListUserActivityData, ListUserActivityErrors, ListUserActivityResponses, ListUserDictionariesData, ListUserDictionariesErrors, ListUserDictionariesResponses, ListWordWatchesData, ListWordWatchesErrors, ListWordWatchesResponses, MarkNotificationsReadData, MarkNotificationsReadErrors, MarkNotificationsReadResponses, MergeAdminContentRequestData, MergeAdminContentRequestErrors, MergeAdminContentRequestResponses, ModerateEpisodeSegmentsData, ModerateEpisodeSegmentsErrors, ModerateEpisodeSegmentsResponses, RefreshAdminPatreonConnectionData, RefreshAdminPatreonConnectionErrors, RefreshAdminPatreonConnectionResponses, RefreshAllAdminPatreonConnectionsData, RefreshAllAdminPatreonConnectionsErrors, RefreshAllAdminPatreonConnectionsResponses, RemoveExcludedMediaData, RemoveExcludedMediaErrors, RemoveExcludedMediaResponses, RemoveFavoriteMediaData, RemoveFavoriteMediaErrors, RemoveFavoriteMediaResponses, RemoveSegmentFromCollectionData, RemoveSegmentFromCollectionErrors, RemoveSegmentFromCollectionResponses, ResendAdminEmailData, ResendAdminEmailErrors, ResendAdminEmailResponses, ReserveUserDictionaryUploadData, ReserveUserDictionaryUploadErrors, ReserveUserDictionaryUploadResponses, RestoreSegmentRevisionData, RestoreSegmentRevisionErrors, RestoreSegmentRevisionResponses, SearchCollectionSegmentsData, SearchCollectionSegmentsErrors, SearchCollectionSegmentsResponses, SearchData, SearchErrors, SearchMediaData, SearchMediaErrors, SearchMediaResponses, SearchResponses, SearchWordsData, SearchWordsErrors, SearchWordsResponses, SetWordWatchData, SetWordWatchErrors, SetWordWatchResponses, StartPatreonLinkData, StartPatreonLinkErrors, StartPatreonLinkResponses, StartTrackerLinkData, StartTrackerLinkErrors, StartTrackerLinkResponses, SyncTrackerConnectionData, SyncTrackerConnectionErrors, SyncTrackerConnectionResponses, TrackUserActivityData, TrackUserActivityErrors, TrackUserActivityResponses, TriggerCoveredWordsUpdateData, TriggerCoveredWordsUpdateErrors, TriggerCoveredWordsUpdateResponses, UnlinkAdminPatreonConnectionData, UnlinkAdminPatreonConnectionErrors, UnlinkAdminPatreonConnectionResponses, UnlinkPatreonData, UnlinkPatreonErrors, UnlinkPatreonResponses, UnlinkTrackerData, UnlinkTrackerErrors, UnlinkTrackerResponses, UnsubscribeFromEmailData, UnsubscribeFromEmailErrors, UnsubscribeFromEmailResponses, UnvoteContentRequestData, UnvoteContentRequestErrors, UnvoteContentRequestResponses, UpdateAdminContentRequestData, UpdateAdminContentRequestErrors, UpdateAdminContentRequestResponses, UpdateAdminReportData, UpdateAdminReportErrors, UpdateAdminReportResponses, UpdateAdminUserQuotaData, UpdateAdminUserQuotaErrors, UpdateAdminUserQuotaResponses, UpdateAnnouncementData, UpdateAnnouncementErrors, UpdateAnnouncementResponses, UpdateCollectionData, UpdateCollectionErrors, UpdateCollectionResponses, UpdateCollectionSegmentData, UpdateCollectionSegmentErrors, UpdateCollectionSegmentResponses, UpdateEmailPreferencesByTokenData, UpdateEmailPreferencesByTokenErrors, UpdateEmailPreferencesByTokenResponses, UpdateEpisodeData, UpdateEpisodeErrors, UpdateEpisodeResponses, UpdateMediaData, UpdateMediaErrors, UpdateMediaResponses, UpdateSegmentData, UpdateSegmentErrors, UpdateSegmentResponses, UpdateTrackerSettingsData, UpdateTrackerSettingsErrors, UpdateTrackerSettingsResponses, UpdateUserDictionariesData, UpdateUserDictionariesErrors, UpdateUserDictionariesResponses, UpdateUserPreferencesData, UpdateUserPreferencesErrors, UpdateUserPreferencesResponses, UpdateWordWatchData, UpdateWordWatchErrors, UpdateWordWatchResponses, VoteContentRequestData, VoteContentRequestErrors, VoteContentRequestResponses, WithdrawContentRequestData, WithdrawContentRequestErrors, WithdrawContentRequestResponses } from './types.gen';
+import type { AddExcludedMediaData, AddExcludedMediaErrors, AddExcludedMediaResponses, AddFavoriteMediaData, AddFavoriteMediaErrors, AddFavoriteMediaResponses, AddSegmentToCollectionData, AddSegmentToCollectionErrors, AddSegmentToCollectionResponses, BatchUpdateAdminReportsData, BatchUpdateAdminReportsErrors, BatchUpdateAdminReportsResponses, BoostContentRequestData, BoostContentRequestErrors, BoostContentRequestResponses, BulkDeleteAdminReportsData, BulkDeleteAdminReportsErrors, BulkDeleteAdminReportsResponses, BulkUpdateAdminReportsData, BulkUpdateAdminReportsErrors, BulkUpdateAdminReportsResponses, CancelAdminEmailBroadcastData, CancelAdminEmailBroadcastErrors, CancelAdminEmailBroadcastResponses, CheckWordWatchData, CheckWordWatchErrors, CheckWordWatchResponses, ClearFamiliarMediaData, ClearFamiliarMediaErrors, ClearFamiliarMediaResponses, CompletePatreonLinkData, CompletePatreonLinkErrors, CompletePatreonLinkResponses, CompleteTrackerLinkData, CompleteTrackerLinkErrors, CompleteTrackerLinkResponses, CompleteUserDictionaryUploadData, CompleteUserDictionaryUploadErrors, CompleteUserDictionaryUploadResponses, CreateAdminEmailBroadcastData, CreateAdminEmailBroadcastErrors, CreateAdminEmailBroadcastResponses, CreateAdminPollData, CreateAdminPollErrors, CreateAdminPollResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateContentRequestData, CreateContentRequestErrors, CreateContentRequestResponses, CreateEpisodeData, CreateEpisodeErrors, CreateEpisodeResponses, CreateFeedbackData, CreateFeedbackErrors, CreateFeedbackResponses, CreateMediaData, CreateMediaErrors, CreateMediaResponses, CreateSegmentData, CreateSegmentErrors, CreateSegmentResponses, CreateSegmentsBatchData, CreateSegmentsBatchErrors, CreateSegmentsBatchResponses, CreateUserApiKeyData, CreateUserApiKeyErrors, CreateUserApiKeyResponses, CreateUserReportData, CreateUserReportErrors, CreateUserReportResponses, DeleteAdminEmailBroadcastData, DeleteAdminEmailBroadcastErrors, DeleteAdminEmailBroadcastResponses, DeleteAdminPollData, DeleteAdminPollErrors, DeleteAdminPollResponses, DeleteAdminReportData, DeleteAdminReportErrors, DeleteAdminReportResponses, DeleteAdminUserData, DeleteAdminUserErrors, DeleteAdminUserResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteEpisodeData, DeleteEpisodeErrors, DeleteEpisodeResponses, DeleteMediaData, DeleteMediaErrors, DeleteMediaResponses, DeleteUserActivityByDateData, DeleteUserActivityByDateErrors, DeleteUserActivityByDateResponses, DeleteUserActivityByIdData, DeleteUserActivityByIdErrors, DeleteUserActivityByIdResponses, DeleteUserActivityData, DeleteUserActivityErrors, DeleteUserActivityResponses, DeleteUserDictionaryData, DeleteUserDictionaryErrors, DeleteUserDictionaryResponses, DeleteWordWatchData, DeleteWordWatchErrors, DeleteWordWatchResponses, EstimateAdminEmailBroadcastData, EstimateAdminEmailBroadcastErrors, EstimateAdminEmailBroadcastResponses, ExportUserDataData, ExportUserDataErrors, ExportUserDataResponses, ForgetFamiliarMediaData, ForgetFamiliarMediaErrors, ForgetFamiliarMediaResponses, GetAdminApiUsageData, GetAdminApiUsageErrors, GetAdminApiUsageResponses, GetAdminDictionariesData, GetAdminDictionariesErrors, GetAdminDictionariesResponses, GetAdminEmailData, GetAdminEmailErrors, GetAdminEmailResponses, GetAdminOverviewData, GetAdminOverviewErrors, GetAdminOverviewResponses, GetAdminPatreonOverviewData, GetAdminPatreonOverviewErrors, GetAdminPatreonOverviewResponses, GetAdminUserData, GetAdminUserErrors, GetAdminUserQuotaData, GetAdminUserQuotaErrors, GetAdminUserQuotaResponses, GetAdminUserResponses, GetAdminUsersWithProvidersData, GetAdminUsersWithProvidersErrors, GetAdminUsersWithProvidersResponses, GetAnnouncementData, GetAnnouncementErrors, GetAnnouncementResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCollectionStatsData, GetCollectionStatsErrors, GetCollectionStatsResponses, GetContentRequestAllowanceData, GetContentRequestAllowanceErrors, GetContentRequestAllowanceResponses, GetCoveredWordsData, GetCoveredWordsErrors, GetCoveredWordsResponses, GetDictionaryKanjiCustomData, GetDictionaryKanjiCustomErrors, GetDictionaryKanjiCustomResponses, GetDictionaryKanjiData, GetDictionaryKanjiErrors, GetDictionaryKanjiIndexData, GetDictionaryKanjiIndexErrors, GetDictionaryKanjiIndexResponses, GetDictionaryKanjiResponses, GetDictionaryVocabularyData, GetDictionaryVocabularyErrors, GetDictionaryVocabularyResponses, GetEmailPreferencesByTokenData, GetEmailPreferencesByTokenErrors, GetEmailPreferencesByTokenResponses, GetEpisodeData, GetEpisodeErrors, GetEpisodeResponses, GetFeedbackFormTokenData, GetFeedbackFormTokenErrors, GetFeedbackFormTokenResponses, GetGrammarIndexData, GetGrammarIndexErrors, GetGrammarIndexResponses, GetGrammarLessonData, GetGrammarLessonErrors, GetGrammarLessonResponses, GetGrammarSearchableData, GetGrammarSearchableErrors, GetGrammarSearchableResponses, GetMeData, GetMediaData, GetMediaErrors, GetMediaResponses, GetMeErrors, GetMeResponses, GetPatreonConnectionData, GetPatreonConnectionErrors, GetPatreonConnectionResponses, GetSearchStatsData, GetSearchStatsErrors, GetSearchStatsResponses, GetSegmentContextData, GetSegmentContextErrors, GetSegmentContextResponses, GetSegmentData, GetSegmentErrors, GetSegmentResponses, GetStatsOverviewData, GetStatsOverviewErrors, GetStatsOverviewResponses, GetTrackerConnectionData, GetTrackerConnectionErrors, GetTrackerConnectionResponses, GetUnreadNotificationCountData, GetUnreadNotificationCountErrors, GetUnreadNotificationCountResponses, GetUserActivityHeatmapData, GetUserActivityHeatmapErrors, GetUserActivityHeatmapResponses, GetUserActivityStatsData, GetUserActivityStatsErrors, GetUserActivityStatsResponses, GetUserPreferencesData, GetUserPreferencesErrors, GetUserPreferencesResponses, IdentifyDictionaryWordData, IdentifyDictionaryWordErrors, IdentifyDictionaryWordResponses, LiftAdminEmailSuppressionData, LiftAdminEmailSuppressionErrors, LiftAdminEmailSuppressionResponses, ListAdminAuditLogData, ListAdminAuditLogErrors, ListAdminAuditLogResponses, ListAdminContentRequestsData, ListAdminContentRequestsErrors, ListAdminContentRequestsResponses, ListAdminEmailBroadcastsData, ListAdminEmailBroadcastsErrors, ListAdminEmailBroadcastsResponses, ListAdminEmailsData, ListAdminEmailsErrors, ListAdminEmailsResponses, ListAdminEmailSuppressionsData, ListAdminEmailSuppressionsErrors, ListAdminEmailSuppressionsResponses, ListAdminFeedbackData, ListAdminFeedbackErrors, ListAdminFeedbackResponses, ListAdminNotificationBroadcastsData, ListAdminNotificationBroadcastsErrors, ListAdminNotificationBroadcastsResponses, ListAdminNotificationSettingsData, ListAdminNotificationSettingsErrors, ListAdminNotificationSettingsResponses, ListAdminPollsData, ListAdminPollsErrors, ListAdminPollsResponses, ListAdminReportsData, ListAdminReportsErrors, ListAdminReportsResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListContentRequestsData, ListContentRequestsErrors, ListContentRequestsResponses, ListEpisodesData, ListEpisodesErrors, ListEpisodesResponses, ListExcludedMediaData, ListExcludedMediaErrors, ListExcludedMediaResponses, ListFamiliarMediaData, ListFamiliarMediaErrors, ListFamiliarMediaResponses, ListFavoriteMediaData, ListFavoriteMediaErrors, ListFavoriteMediaResponses, ListMediaData, ListMediaErrors, ListMediaResponses, ListMyContentRequestsData, ListMyContentRequestsErrors, ListMyContentRequestsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListPollsData, ListPollsErrors, ListPollsResponses, ListSegmentRevisionsData, ListSegmentRevisionsErrors, ListSegmentRevisionsResponses, ListSegmentsData, ListSegmentsErrors, ListSegmentsResponses, ListTiersData, ListTiersErrors, ListTiersResponses, ListUserActivityData, ListUserActivityErrors, ListUserActivityResponses, ListUserDictionariesData, ListUserDictionariesErrors, ListUserDictionariesResponses, ListWordWatchesData, ListWordWatchesErrors, ListWordWatchesResponses, MarkNotificationsReadData, MarkNotificationsReadErrors, MarkNotificationsReadResponses, MergeAdminContentRequestData, MergeAdminContentRequestErrors, MergeAdminContentRequestResponses, ModerateEpisodeSegmentsData, ModerateEpisodeSegmentsErrors, ModerateEpisodeSegmentsResponses, PreviewAdminEmailTemplateData, PreviewAdminEmailTemplateErrors, PreviewAdminEmailTemplateResponses, PreviewContentRequestData, PreviewContentRequestErrors, PreviewContentRequestResponses, RefreshAdminPatreonConnectionData, RefreshAdminPatreonConnectionErrors, RefreshAdminPatreonConnectionResponses, RefreshAllAdminPatreonConnectionsData, RefreshAllAdminPatreonConnectionsErrors, RefreshAllAdminPatreonConnectionsResponses, RemoveExcludedMediaData, RemoveExcludedMediaErrors, RemoveExcludedMediaResponses, RemoveFavoriteMediaData, RemoveFavoriteMediaErrors, RemoveFavoriteMediaResponses, RemoveSegmentFromCollectionData, RemoveSegmentFromCollectionErrors, RemoveSegmentFromCollectionResponses, ResendAdminEmailData, ResendAdminEmailErrors, ResendAdminEmailResponses, ReserveUserDictionaryUploadData, ReserveUserDictionaryUploadErrors, ReserveUserDictionaryUploadResponses, RestoreSegmentRevisionData, RestoreSegmentRevisionErrors, RestoreSegmentRevisionResponses, ReverseDictionaryLookupData, ReverseDictionaryLookupErrors, ReverseDictionaryLookupResponses, RevokeAdminUserSessionsData, RevokeAdminUserSessionsErrors, RevokeAdminUserSessionsResponses, SearchCollectionSegmentsData, SearchCollectionSegmentsErrors, SearchCollectionSegmentsResponses, SearchData, SearchErrors, SearchMediaData, SearchMediaErrors, SearchMediaResponses, SearchResponses, SearchWordsData, SearchWordsErrors, SearchWordsResponses, SendAdminEmailBroadcastData, SendAdminEmailBroadcastErrors, SendAdminEmailBroadcastResponses, SendAdminNotificationBroadcastData, SendAdminNotificationBroadcastErrors, SendAdminNotificationBroadcastResponses, SetWordWatchData, SetWordWatchErrors, SetWordWatchResponses, StartPatreonLinkData, StartPatreonLinkErrors, StartPatreonLinkResponses, StartTrackerLinkData, StartTrackerLinkErrors, StartTrackerLinkResponses, SyncTrackerConnectionData, SyncTrackerConnectionErrors, SyncTrackerConnectionResponses, TestAdminEmailBroadcastData, TestAdminEmailBroadcastErrors, TestAdminEmailBroadcastResponses, TrackUserActivityData, TrackUserActivityErrors, TrackUserActivityResponses, TriggerCoveredWordsUpdateData, TriggerCoveredWordsUpdateErrors, TriggerCoveredWordsUpdateResponses, UnlinkAdminPatreonConnectionData, UnlinkAdminPatreonConnectionErrors, UnlinkAdminPatreonConnectionResponses, UnlinkPatreonData, UnlinkPatreonErrors, UnlinkPatreonResponses, UnlinkTrackerData, UnlinkTrackerErrors, UnlinkTrackerResponses, UnsubscribeFromEmailData, UnsubscribeFromEmailErrors, UnsubscribeFromEmailResponses, UnvoteContentRequestData, UnvoteContentRequestErrors, UnvoteContentRequestResponses, UpdateAdminContentRequestData, UpdateAdminContentRequestErrors, UpdateAdminContentRequestResponses, UpdateAdminEmailBroadcastData, UpdateAdminEmailBroadcastErrors, UpdateAdminEmailBroadcastResponses, UpdateAdminFeedbackData, UpdateAdminFeedbackErrors, UpdateAdminFeedbackResponses, UpdateAdminNotificationSettingData, UpdateAdminNotificationSettingErrors, UpdateAdminNotificationSettingResponses, UpdateAdminPollData, UpdateAdminPollErrors, UpdateAdminPollResponses, UpdateAdminReportData, UpdateAdminReportErrors, UpdateAdminReportResponses, UpdateAdminUserQuotaData, UpdateAdminUserQuotaErrors, UpdateAdminUserQuotaResponses, UpdateAdminUserRoleData, UpdateAdminUserRoleErrors, UpdateAdminUserRoleResponses, UpdateAnnouncementData, UpdateAnnouncementErrors, UpdateAnnouncementResponses, UpdateCollectionData, UpdateCollectionErrors, UpdateCollectionResponses, UpdateCollectionSegmentData, UpdateCollectionSegmentErrors, UpdateCollectionSegmentResponses, UpdateEmailPreferencesByTokenData, UpdateEmailPreferencesByTokenErrors, UpdateEmailPreferencesByTokenResponses, UpdateEpisodeData, UpdateEpisodeErrors, UpdateEpisodeResponses, UpdateMediaData, UpdateMediaErrors, UpdateMediaResponses, UpdateSegmentData, UpdateSegmentErrors, UpdateSegmentResponses, UpdateTrackerSettingsData, UpdateTrackerSettingsErrors, UpdateTrackerSettingsResponses, UpdateUserDictionariesData, UpdateUserDictionariesErrors, UpdateUserDictionariesResponses, UpdateUserPreferencesData, UpdateUserPreferencesErrors, UpdateUserPreferencesResponses, UpdateWordWatchData, UpdateWordWatchErrors, UpdateWordWatchResponses, UploadAdminEmailAssetData, UploadAdminEmailAssetErrors, UploadAdminEmailAssetResponses, VoteContentRequestData, VoteContentRequestErrors, VoteContentRequestResponses, VotePollData, VotePollErrors, VotePollResponses, WithdrawContentRequestData, WithdrawContentRequestErrors, WithdrawContentRequestResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean> = Options2<TData, ThrowOnError> & {
     /**
@@ -37,6 +37,14 @@ export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends 
  * Open requests against the limit, this month's boosts, and which active requests the reader voted for, boosted or filed.
  */
 /**
+ * Preview a request link
+ *
+ * What filing this link would do: the title and cover it names, whether that title is already on Nadeshiko (with the
+ * episodes we hold and, for anime, the total its source lists) and the open request it would vote on instead.
+ * Nothing is written.
+ *
+ */
+/**
  * List the signed-in reader's own or voted content requests
  *
  * Returns requests filed by the signed-in reader (`OWN`) or requests they voted for or boosted (`VOTED`), across all statuses.
@@ -60,6 +68,18 @@ export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends 
  * Spends one of this month's boosts on an active request. A boost counts as five votes, is permanent and can be
  * given once per request. Patrons get boosts each calendar month (UTC) by Patreon tier.
  *
+ */
+/**
+ * List polls
+ *
+ * Open polls (newest first) or closed ones (most recently closed first). Public; with a session the reader's own
+ * vote is included and the counts of polls they voted on are shown.
+ *
+ */
+/**
+ * Vote in a poll
+ *
+ * One vote per account, final. A single-answer poll takes exactly one option; a multiple-answer poll one or more.
  */
 /**
  * The signed-in reader's notifications, newest first
@@ -199,11 +219,19 @@ export const searchMedia = <ThrowOnError extends boolean = false>(options: Optio
  *
  */
 /**
+ * Japanese words for an English meaning, for our own server only
+ *
+ * English → Japanese lookup (`eat` gives 食べる, 食う, 喫する…): the words whose
+ * English meanings contain the query, best first, in the word card's shape.
+ * Called by the frontend server, which caches it.
+ *
+ */
+/**
  * Every jōyō and JLPT kanji, for our own server only
  *
  * The kanji index page's list: the 2,136 jōyō kanji and any other JLPT kanji,
- * each with its school grade, JLPT level, newspaper rank, one reading and one
- * meaning. Called by the frontend server, which caches it.
+ * each with its school grade, JLPT level, Kanji Kentei level, stroke count,
+ * newspaper rank, one reading and one meaning to show, and every reading and meaning to search. Called by the frontend server, which caches it.
  *
  */
 /**
@@ -214,6 +242,50 @@ export const searchMedia = <ThrowOnError extends boolean = false>(options: Optio
  * the words written with it that Nadeshiko's subtitles use most. Called by the
  * frontend server, which caches it; refused unless the request came through our
  * own Nitro proxy.
+ *
+ */
+/**
+ * One kanji from the reader's own kanji dictionaries, for our own server only
+ *
+ * The reader's part of the kanji card: entries and frequencies from their enabled custom kanji dictionaries.
+ * Separate from the shared kanji card so that one stays cached for everyone. The frontend server forwards the
+ * reader's session cookie; without a session the answer is empty. Refused unless the request came through our own
+ * Nitro proxy.
+ *
+ */
+/**
+ * Every word of one JLPT level, for our own server only
+ *
+ * The vocabulary page's list: every word of a JLPT level with its usual spelling,
+ * reading, furigana, a short meaning and its rank in our corpus, plus how many words
+ * each level has. Called by the frontend server, which caches it.
+ *
+ */
+/**
+ * One JLPT level's grammar lessons, for our own server only
+ *
+ * The grammar index page (task 57): a level's units in study order, each with
+ * its lessons (pattern, meaning) and how many served sentences each matches,
+ * plus how many lessons every level has. Called by the frontend server, which
+ * caches it.
+ *
+ */
+/**
+ * All searchable grammar points across JLPT and Non-JLPT levels, for our own server only
+ *
+ * Returns every grammar point available as a search filter across N5–N1 and
+ * Non-JLPT, including search-only points that do not yet have full lesson pages.
+ * Called by the frontend server, which caches it for the search bar popover.
+ *
+ */
+/**
+ * One grammar lesson with its sentences, for our own server only
+ *
+ * A grammar point's lesson (task 57): its text (English for now), its place in
+ * its unit and level, and real sentences its rule matched, each with the span
+ * of the grammar: one per structure row and usage example (by slot) and up to
+ * nine scenes. Only safe sentences with a scene are chosen. Called by the
+ * frontend server, which caches it.
  *
  */
 /**
@@ -1025,6 +1097,40 @@ export const removeSegmentFromCollection = <ThrowOnError extends boolean = false
  *
  */
 /**
+ * List what admins did
+ *
+ * Newest first: role and quota changes, bans, sign-outs, deletions, Patreon
+ * unlinks and feedback triage.
+ *
+ */
+/**
+ * API usage by account for one billing period
+ *
+ * Accounts that called the API in the period, heaviest first, with the limit
+ * in force for each.
+ *
+ */
+/**
+ * Custom dictionary storage and imports
+ *
+ * Stored dictionary files by status and size, the accounts using the most
+ * indexed space, and imports that failed or stalled.
+ *
+ */
+/**
+ * List feedback sent from the site
+ *
+ * Newest first. Reading the inbox does not touch the notification email each
+ * submission sends.
+ *
+ */
+/**
+ * Mark feedback handled or open again
+ *
+ * Marking it handled keeps the first handled time; reopening clears it.
+ *
+ */
+/**
  * Get current announcement
  *
  * Returns the current announcement if one is active. Public endpoint (no auth required).
@@ -1051,6 +1157,21 @@ export const removeSegmentFromCollection = <ThrowOnError extends boolean = false
  *
  */
 /**
+ * Delete an account
+ *
+ * Permanently deletes the account and everything that cascades from it, the
+ * same as a reader deleting their own account. Refuses the caller's own
+ * account and admin accounts (demote first).
+ *
+ */
+/**
+ * Read one account for the admin user panel
+ *
+ * The account, its quota state, Patreon and tracker links, live sessions and
+ * how much it has filed (reports, requests, feedback).
+ *
+ */
+/**
  * Read an account's quota state
  *
  * The tier, the override, the limit those resolve to, and how much of the
@@ -1066,19 +1187,49 @@ export const removeSegmentFromCollection = <ThrowOnError extends boolean = false
  *
  */
 /**
+ * Change an account's role
+ *
+ * Takes effect on the account's next request. Refuses the caller's own
+ * account so an admin cannot lock themselves out.
+ *
+ */
+/**
+ * Sign an account out everywhere
+ *
+ * Deletes every session of the account. API keys are not touched.
+ *
+ */
+/**
  * List content requests with requester and duplicate flags
  */
 /**
  * Change a content request
  *
  * Edits a request or moves it between statuses. Declining needs a reason, which readers see. Moving a request to
- * IN_PROGRESS or RELEASED emails everyone who voted for or boosted it (unless they opted out of request news).
+ * IN_PROGRESS or RELEASED emails everyone who voted for or boosted it (unless they opted out of request news), unless
+ * `notify` is false.
  *
  */
 /**
  * Merge a duplicate request into another
  *
  * Moves the duplicate's voters and boosters to the target (no one counts twice) and declines the duplicate with a pointer to it.
+ */
+/**
+ * List every poll with its counts
+ */
+/**
+ * Create a poll
+ */
+/**
+ * Delete a poll and its votes
+ */
+/**
+ * Change or close a poll
+ *
+ * The question and the close date can always change; `closeNow` closes the poll at once. Options, `multiple` and
+ * `audience` can only change while nobody has voted (409 otherwise).
+ *
  */
 /**
  * List linked Patreon connections, tier mapping and manual quota exceptions
@@ -1141,4 +1292,46 @@ export const removeSegmentFromCollection = <ThrowOnError extends boolean = false
  * Removes an address from our suppression list and from the SES account-level list, so mail to
  * it is attempted again. Complaints are refused.
  *
+ */
+/**
+ * List all registered notification and email kinds with their runtime settings and 7-day volume
+ */
+/**
+ * Update runtime toggles, parameters, or template overrides for a notification/email kind
+ */
+/**
+ * Render a live HTML preview for an email template and optionally send a [TEST] email
+ */
+/**
+ * List recent official in-site notification broadcasts
+ */
+/**
+ * Send an official in-site notification to one user, Patrons, or all users
+ */
+/**
+ * List email broadcasts (drafts, sending, sent)
+ */
+/**
+ * Create a draft email broadcast
+ */
+/**
+ * Estimate eligible opted-in recipient count for a broadcast audience
+ */
+/**
+ * Upload an inline image (base64 data URL) for use in email broadcasts
+ */
+/**
+ * Delete a draft email broadcast
+ */
+/**
+ * Update a draft email broadcast
+ */
+/**
+ * Send a [TEST] copy of an email broadcast to an admin email address
+ */
+/**
+ * Launch (or resume) sending an email broadcast via the rate-limited worker
+ */
+/**
+ * Cancel an in-progress email broadcast between batches
  */
